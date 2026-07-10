@@ -1,0 +1,40 @@
+package net.dunecreations.camped.datagen;
+
+import net.dunecreations.camped.Camped;
+import net.dunecreations.camped.block.util.CPTags;
+import net.dunecreations.camped.item.CampedFishingBait;
+import net.minecraft.core.HolderLookup;
+import net.minecraft.data.PackOutput;
+import net.minecraft.data.tags.ItemTagsProvider;
+import net.minecraft.world.level.block.Block;
+import net.neoforged.neoforge.common.data.ExistingFileHelper;
+import org.jetbrains.annotations.Nullable;
+
+import java.util.concurrent.CompletableFuture;
+
+public class CPItemTagProvider extends ItemTagsProvider {
+    public CPItemTagProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider,
+                              CompletableFuture<TagLookup<Block>> blockTags, @Nullable ExistingFileHelper existingFileHelper) {
+        super(output, lookupProvider, blockTags, Camped.MOD_ID, existingFileHelper);
+    }
+
+    @Override
+    protected void addTags(HolderLookup.Provider provider) {
+        tag(CPTags.Items.IS_FISHING_BAIT)
+                .add(CampedFishingBait.WORM.get())
+                .add(CampedFishingBait.BEETLE.get())
+                .add(CampedFishingBait.HOUSEFLY.get())
+                .add(CampedFishingBait.MAGGOT.get())
+                .add(CampedFishingBait.SEAWEED.get())
+                .add(CampedFishingBait.MINNOW.get())
+                .add(CampedFishingBait.FISH_HEAD.get());
+
+        tag(CPTags.Items.COMMON_BAIT)
+                .add(CampedFishingBait.WORM.get())
+                .add(CampedFishingBait.BEETLE.get())
+                .add(CampedFishingBait.HOUSEFLY.get())
+                .add(CampedFishingBait.MAGGOT.get())
+                .add(CampedFishingBait.SEAWEED.get())
+                .add(CampedFishingBait.MINNOW.get())
+                .add(CampedFishingBait.FISH_HEAD.get());    }
+}
