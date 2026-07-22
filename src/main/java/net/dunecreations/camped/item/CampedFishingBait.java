@@ -9,6 +9,7 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 public class CampedFishingBait {
     public static final DeferredRegister.Items BAIT = DeferredRegister.createItems(Camped.MOD_ID);
 
+//  Common
     public static final DeferredItem<Item> WORM = BAIT.register("worm",
             () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> BEETLE = BAIT.register("beetle",
@@ -22,6 +23,20 @@ public class CampedFishingBait {
     public static final DeferredItem<Item> MINNOW = BAIT.register("minnow",
             () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> FISH_HEAD = BAIT.register("fish_head",
+            () -> new Item(new Item.Properties()));
+
+//  Spider
+    public static final DeferredItem<Item> SPIDER = BAIT.register("spider",
+            () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> CAVE_SPIDER = BAIT.register("cave_spider",
+            () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> TARANTULA = BAIT.register("tarantula",
+            () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> WOLF_SPIDER = BAIT.register("wolf_spider",
+            () -> new Item(new Item.Properties()));
+
+//  Rare
+    public static final DeferredItem<Item> BAT = BAIT.register("bat",
             () -> new Item(new Item.Properties()));
 
 

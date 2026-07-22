@@ -1,5 +1,6 @@
 package net.dunecreations.camped;
 
+import net.dunecreations.camped.block.custom.CampedBaitCrate;
 import net.dunecreations.camped.item.CampedCreativeModeTabs;
 import net.dunecreations.camped.item.CampedFishingBait;
 import net.dunecreations.camped.item.CampedItems;
@@ -54,6 +55,7 @@ public class Camped {
         CampedItems.register(modEventBus);
         CampedCreativeModeTabs.register(modEventBus);
         CampedFishingBait.register(modEventBus);
+        CampedBaitCrate.register(modEventBus);
 
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);

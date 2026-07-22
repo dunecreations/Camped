@@ -2,7 +2,6 @@ package net.dunecreations.camped.datagen;
 
 import net.dunecreations.camped.Camped;
 import net.dunecreations.camped.block.custom.CampedBaitCrate;
-import net.dunecreations.camped.block.util.CPTags;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.tags.BlockTags;
@@ -19,11 +18,11 @@ public class CPBlockTagProvider extends BlockTagsProvider {
 
     @Override
     protected void addTags(HolderLookup.Provider provider) {
-//        tag(CPTags.Items.IS_FISHING_BAIT)
+//        tag(CPTags.Items.FISHING_BAIT)
 //                .add(CampedItems.LANTERN_OIL.get());
 
         tag(BlockTags.MINEABLE_WITH_AXE)
-                .add(CampedBaitCrate.BASIC_BAIT_CRATE.get());
+                .add(CampedBaitCrate.COMMON_BAIT_CRATE.get());
 
         tag(BlockTags.MINEABLE_WITH_PICKAXE)
                 .add(CampedBaitCrate.RARE_BAIT_CRATE.get())

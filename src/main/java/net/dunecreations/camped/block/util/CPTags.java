@@ -10,8 +10,8 @@ import net.minecraft.world.level.block.Block;
 
 public class CPTags {
     public static class Blocks {
-        public static final TagKey<Block> IS_FLOAT_MISC = createTag("is_float_misc");
-        public static final TagKey<Block> IS_BAIT_CRATE = createTag("is_bait_crate");
+        public static final TagKey<Block> FLOAT_MISC = createTag("float_misc");
+        public static final TagKey<Block> BAIT_CRATE = createTag("bait_crate");
 
 
         private static TagKey<Block> createTag(String name) {
@@ -20,7 +20,8 @@ public class CPTags {
     }
 
     public static class Items {
-        public static final TagKey<Item> IS_FISHING_BAIT = createTag("is_fishing_bait");
+        public static final TagKey<Item> FISHING_BAIT = createTag("fishing_bait");
+        public static final TagKey<Item> SPIDER = createTag("spider");
 
         public static final TagKey<Item> COMMON_BAIT = createTag("common_bait");
         public static final TagKey<Item> RARE_BAIT = createTag("rare_bait");

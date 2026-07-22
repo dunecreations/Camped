@@ -6,6 +6,7 @@ import net.dunecreations.camped.item.CampedFishingBait;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.tags.ItemTagsProvider;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Block;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
 import org.jetbrains.annotations.Nullable;
@@ -20,14 +21,16 @@ public class CPItemTagProvider extends ItemTagsProvider {
 
     @Override
     protected void addTags(HolderLookup.Provider provider) {
-        tag(CPTags.Items.IS_FISHING_BAIT)
-                .add(CampedFishingBait.WORM.get())
-                .add(CampedFishingBait.BEETLE.get())
-                .add(CampedFishingBait.HOUSEFLY.get())
-                .add(CampedFishingBait.MAGGOT.get())
-                .add(CampedFishingBait.SEAWEED.get())
-                .add(CampedFishingBait.MINNOW.get())
-                .add(CampedFishingBait.FISH_HEAD.get());
+        tag(CPTags.Items.FISHING_BAIT)
+                .addTag(CPTags.Items.COMMON_BAIT)
+                .addTag(CPTags.Items.RARE_BAIT)
+                .addTag(CPTags.Items.EPIC_BAIT);
+
+        tag(CPTags.Items.SPIDER)
+                .add(CampedFishingBait.SPIDER.get())
+                .add(CampedFishingBait.CAVE_SPIDER.get())
+                .add(CampedFishingBait.TARANTULA.get())
+                .add(CampedFishingBait.WOLF_SPIDER.get());
 
         tag(CPTags.Items.COMMON_BAIT)
                 .add(CampedFishingBait.WORM.get())
@@ -36,5 +39,11 @@ public class CPItemTagProvider extends ItemTagsProvider {
                 .add(CampedFishingBait.MAGGOT.get())
                 .add(CampedFishingBait.SEAWEED.get())
                 .add(CampedFishingBait.MINNOW.get())
-                .add(CampedFishingBait.FISH_HEAD.get());    }
+                .add(CampedFishingBait.FISH_HEAD.get());
+
+        tag(CPTags.Items.RARE_BAIT)
+                .add(CampedFishingBait.BAT.get())
+                .add(Items.EGG)
+                .addTag(CPTags.Items.SPIDER);
+    }
 }

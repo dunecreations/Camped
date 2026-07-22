@@ -7,9 +7,7 @@ import net.minecraft.data.loot.BlockLootSubProvider;
 import net.minecraft.world.flag.FeatureFlags;
 import net.minecraft.world.level.storage.loot.LootPool;
 import net.minecraft.world.level.storage.loot.LootTable;
-import net.minecraft.world.level.storage.loot.entries.LootItem;
 import net.minecraft.world.level.storage.loot.entries.TagEntry;
-import net.minecraft.world.level.storage.loot.providers.number.ConstantValue;
 import net.minecraft.world.level.storage.loot.providers.number.UniformGenerator;
 
 import java.util.Set;
@@ -41,14 +39,22 @@ public class CPBlockLootTableProvider extends BlockLootSubProvider {
 //        this.add(CampedBaitCrate.BASIC_BAIT_CRATE.get(),
 //                block -> LootTable.lootTable().withPool(
 //                        LootPool.lootPool()
-//                                .setRolls(ConstantValue.exactly(1.0F))
+//                                .setRolls(ConstantValue.exactly(1.0F, 5.0f))
 //                                .add(TagEntry.expandTag(CPTags.Items.COMMON_BAIT))));
 
 
-        this.add(CampedBaitCrate.BASIC_BAIT_CRATE.get(),
+        this.add(CampedBaitCrate.COMMON_BAIT_CRATE.get(),
                 block -> LootTable.lootTable().withPool(
                         LootPool.lootPool()
                                 .setRolls(UniformGenerator.between(1.0F, 5.0F))
-                                .add(TagEntry.expandTag(CPTags.Items.COMMON_BAIT))));
+                                .add(TagEntry.expandTag(CPTags.Items.COMMON_BAIT).setWeight(80))
+                                .add(TagEntry.expandTag(CPTags.Items.RARE_BAIT).setWeight(15))));
+        this.add(CampedBaitCrate.RARE_BAIT_CRATE.get(),
+                block -> LootTable.lootTable().withPool(
+                        LootPool.lootPool()
+                                .setRolls(UniformGenerator.between(1.0F, 3.0F))
+                                .add(TagEntry.expandTag(CPTags.Items.COMMON_BAIT).setWeight(20))
+                                .add(TagEntry.expandTag(CPTags.Items.RARE_BAIT).setWeight(70))
+                ));
     }
 }
