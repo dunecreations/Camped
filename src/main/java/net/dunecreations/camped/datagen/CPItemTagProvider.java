@@ -39,11 +39,13 @@ public class CPItemTagProvider extends ItemTagsProvider {
                 .add(CampedFishingBait.MAGGOT.get())
                 .add(CampedFishingBait.SEAWEED.get())
                 .add(CampedFishingBait.MINNOW.get())
-                .add(CampedFishingBait.FISH_HEAD.get());
+                .add(CampedFishingBait.FISH_HEAD.get())
+                .add(CampedFishingBait.CRICKET.get());
 
         tag(CPTags.Items.RARE_BAIT)
                 .add(CampedFishingBait.BAT.get())
                 .add(Items.EGG)
+                .add(CampedFishingBait.FISH_EGGS.get())
                 .addTag(CPTags.Items.SPIDER);
     }
 }

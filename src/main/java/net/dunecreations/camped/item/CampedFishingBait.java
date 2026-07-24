@@ -24,6 +24,8 @@ public class CampedFishingBait {
             () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> FISH_HEAD = BAIT.register("fish_head",
             () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> CRICKET = BAIT.register("cricket",
+            () -> new Item(new Item.Properties()));
 
 //  Spider
     public static final DeferredItem<Item> SPIDER = BAIT.register("spider",
@@ -37,6 +39,8 @@ public class CampedFishingBait {
 
 //  Rare
     public static final DeferredItem<Item> BAT = BAIT.register("bat",
+            () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> FISH_EGGS = BAIT.register("fish_eggs",
             () -> new Item(new Item.Properties()));
 
 
