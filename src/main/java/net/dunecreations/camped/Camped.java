@@ -3,6 +3,7 @@ package net.dunecreations.camped;
 import net.dunecreations.camped.block.custom.CampedBaitCrate;
 import net.dunecreations.camped.item.CampedCreativeModeTabs;
 import net.dunecreations.camped.item.CampedFishingBait;
+import net.dunecreations.camped.item.CampedFood;
 import net.dunecreations.camped.item.CampedItems;
 import org.slf4j.Logger;
 
@@ -56,6 +57,7 @@ public class Camped {
         CampedCreativeModeTabs.register(modEventBus);
         CampedFishingBait.register(modEventBus);
         CampedBaitCrate.register(modEventBus);
+        CampedFood.register(modEventBus);
 
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);
