@@ -23,9 +23,6 @@ public class CampedBaitCrate {
     public static final DeferredBlock<Block> RARE_BAIT_CRATE = BAITCRATE.register("rare_bait_crate",
             () -> new Block(BlockBehaviour.Properties.of()
                     .sound(SoundType.STONE).strength(2.4F)));
-    public static final DeferredBlock<Block> EPIC_BAIT_CRATE = BAITCRATE.register("epic_bait_crate",
-            () -> new Block(BlockBehaviour.Properties.of()
-                    .sound(SoundType.STONE).strength(2.4F)));
 
 
 

@@ -23,8 +23,7 @@ public class CPItemTagProvider extends ItemTagsProvider {
     protected void addTags(HolderLookup.Provider provider) {
         tag(CPTags.Items.FISHING_BAIT)
                 .addTag(CPTags.Items.COMMON_BAIT)
-                .addTag(CPTags.Items.RARE_BAIT)
-                .addTag(CPTags.Items.EPIC_BAIT);
+                .addTag(CPTags.Items.RARE_BAIT);
 
         tag(CPTags.Items.SPIDER)
                 .add(CampedFishingBait.SPIDER.get())

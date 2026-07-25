@@ -11,6 +11,8 @@ public class CampedFood {
 
     public static final DeferredItem<Item> MARSHMALLOW = EDIBLE.register("marshmallow",
             () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> MARSHMALLOW_ON_A_TWIG = EDIBLE.register("marshmallow_on_a_twig",
+            () -> new Item(new Item.Properties()));
 
 
 

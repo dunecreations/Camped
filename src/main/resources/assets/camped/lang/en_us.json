@@ -1,6 +1,13 @@
 {
   "itemGroup.camped": "Camped",
-  "block.camped.example_block": "Example Block",
-  "item.camped.example_item": "Example Item",
+  "itemGroup.camped_bait": "Camped Bait",
 
+  "item.camped.lantern_oil": "Lantern Oil",
+  "item.camped.fishing_net": "Fishing Net",
+  "item.camped.twig": "Twig",
+  "item.camped.marshmallow": "Marshmallow",
+  "item.camped.marshmallow_on_a_twig": "Marshmallow on a Twig",
+
+  "block.camped.common_bait_crate": "Common Bait Crate",
+  "block.camped.rare_bait_crate": "Rare Bait Crate"
 }

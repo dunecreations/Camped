@@ -1,7 +1,5 @@
 {
   "values": [
-    "camped:common_bait_crate",
-    "camped:rare_bait_crate",
-    "camped:epic_bait_crate"
+    "camped:rare_bait_crate"
   ]
 }

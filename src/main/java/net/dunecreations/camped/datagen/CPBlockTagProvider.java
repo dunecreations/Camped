@@ -25,7 +25,6 @@ public class CPBlockTagProvider extends BlockTagsProvider {
                 .add(CampedBaitCrate.COMMON_BAIT_CRATE.get());
 
         tag(BlockTags.MINEABLE_WITH_PICKAXE)
-                .add(CampedBaitCrate.RARE_BAIT_CRATE.get())
-                .add(CampedBaitCrate.EPIC_BAIT_CRATE.get());
+                .add(CampedBaitCrate.RARE_BAIT_CRATE.get());
     }
 }

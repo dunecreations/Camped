@@ -2,9 +2,11 @@ package net.dunecreations.camped.datagen;
 
 import net.dunecreations.camped.block.custom.CampedBaitCrate;
 import net.dunecreations.camped.block.util.CPTags;
+import net.minecraft.core.Holder;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.loot.BlockLootSubProvider;
 import net.minecraft.world.flag.FeatureFlags;
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.storage.loot.LootPool;
 import net.minecraft.world.level.storage.loot.LootTable;
 import net.minecraft.world.level.storage.loot.entries.TagEntry;
@@ -47,14 +49,20 @@ public class CPBlockLootTableProvider extends BlockLootSubProvider {
                 block -> LootTable.lootTable().withPool(
                         LootPool.lootPool()
                                 .setRolls(UniformGenerator.between(1.0F, 5.0F))
-                                .add(TagEntry.expandTag(CPTags.Items.COMMON_BAIT).setWeight(80))
+                                .add(TagEntry.expandTag(CPTags.Items.COMMON_BAIT).setWeight(85))
                                 .add(TagEntry.expandTag(CPTags.Items.RARE_BAIT).setWeight(15))));
         this.add(CampedBaitCrate.RARE_BAIT_CRATE.get(),
                 block -> LootTable.lootTable().withPool(
                         LootPool.lootPool()
                                 .setRolls(UniformGenerator.between(1.0F, 3.0F))
                                 .add(TagEntry.expandTag(CPTags.Items.COMMON_BAIT).setWeight(20))
-                                .add(TagEntry.expandTag(CPTags.Items.RARE_BAIT).setWeight(70))
+                                .add(TagEntry.expandTag(CPTags.Items.RARE_BAIT).setWeight(80))
                 ));
     }
+
+    @Override
+    protected Iterable<Block> getKnownBlocks() {
+        return CampedBaitCrate.BAITCRATE.getEntries().stream().map(Holder::value)::iterator;
+    }
+
 }
