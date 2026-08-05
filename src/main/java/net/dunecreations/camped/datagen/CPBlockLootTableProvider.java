@@ -41,7 +41,7 @@ public class CPBlockLootTableProvider extends BlockLootSubProvider {
 //        this.add(CampedBaitCrate.BASIC_BAIT_CRATE.get(),
 //                block -> LootTable.lootTable().withPool(
 //                        LootPool.lootPool()
-//                                .setRolls(ConstantValue.exactly(1.0F, 5.0f))
+//                                .setRolls(UniformGenerator.between(1.0F, 5.0f))
 //                                .add(TagEntry.expandTag(CPTags.Items.COMMON_BAIT))));
 
 
