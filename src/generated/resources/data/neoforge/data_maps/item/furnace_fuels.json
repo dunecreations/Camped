@@ -2,6 +2,9 @@
   "values": {
     "camped:lantern_oil": {
       "burn_time": 600
+    },
+    "camped:sunflower_oil": {
+      "burn_time": 150
     }
   }
 }

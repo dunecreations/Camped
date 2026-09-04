@@ -1,5 +1,6 @@
 package net.dunecreations.camped.datagen;
 
+import net.dunecreations.camped.item.CampedBurnableItem;
 import net.dunecreations.camped.item.CampedItems;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
@@ -17,6 +18,7 @@ public class CPDataMapProvider extends DataMapProvider {
     @Override
     protected void gather() {
         this.builder(NeoForgeDataMaps.FURNACE_FUELS)
-                .add(CampedItems.LANTERN_OIL.getId(), new FurnaceFuel(600), false);
+                .add(CampedBurnableItem.LANTERN_OIL.getId(), new FurnaceFuel(600), false)
+                .add(CampedBurnableItem.SUNFLOWER_OIL.getId(), new FurnaceFuel(150), false);
     }
 }

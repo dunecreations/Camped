@@ -33,7 +33,7 @@ public class CampedBaitCrate {
     }
 
     private static <T extends Block> void registerBlockItem(String name, DeferredBlock<T> block) {
-        CampedItems.ITEMS.register(name, () -> new BlockItem(block.get(), new Item.Properties()));
+        CampedItems.CAMPITEMS.register(name, () -> new BlockItem(block.get(), new Item.Properties()));
     }
 
     public static void register(IEventBus eventBus) {

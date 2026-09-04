@@ -7,17 +7,20 @@ import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
 public class CampedItems {
-    public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(Camped.MOD_ID);
+    public static final DeferredRegister.Items CAMPITEMS = DeferredRegister.createItems(Camped.MOD_ID);
 
-    public static final DeferredItem<Item> LANTERN_OIL = ITEMS.register("lantern_oil",
+    public static final DeferredItem<Item> FISHING_NET = CAMPITEMS.register("fishing_net",
             () -> new Item(new Item.Properties()));
-    public static final DeferredItem<Item> FISHING_NET = ITEMS.register("fishing_net",
+    public static final DeferredItem<Item> TWIG = CAMPITEMS.register("twig",
             () -> new Item(new Item.Properties()));
-    public static final DeferredItem<Item> TWIG = ITEMS.register("twig",
+    public static final DeferredItem<Item> ROPE = CAMPITEMS.register("rope",
+            () -> new Item(new Item.Properties()));
+
+    public static final DeferredItem<Item> WOODEN_BEER_MUG = CAMPITEMS.register("wooden_beer_mug",
             () -> new Item(new Item.Properties()));
 
 
     public static void register(IEventBus eventBus) {
-        ITEMS.register(eventBus);
+        CAMPITEMS.register(eventBus);
     }
 }

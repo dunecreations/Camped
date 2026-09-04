@@ -2,6 +2,7 @@ package net.dunecreations.camped.datagen;
 
 import net.dunecreations.camped.Camped;
 import net.dunecreations.camped.block.util.CPTags;
+import net.dunecreations.camped.item.CampedBurnableItem;
 import net.dunecreations.camped.item.CampedFishingBait;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
@@ -46,5 +47,9 @@ public class CPItemTagProvider extends ItemTagsProvider {
                 .add(Items.EGG)
                 .add(CampedFishingBait.FISH_EGGS.get())
                 .addTag(CPTags.Items.SPIDER);
+
+        tag(CPTags.Items.OIL)
+                .add(CampedBurnableItem.LANTERN_OIL.get())
+                .add(CampedBurnableItem.SUNFLOWER_OIL.get());
     }
 }

@@ -20,12 +20,15 @@ public class CampedCreativeModeTabs {
     public static final Supplier<CreativeModeTab> CAMPED = CREATIVE_MODE_TABS.register("camped",
             () -> CreativeModeTab.builder()
                     .title(Component.translatable("creative.camped.camped"))
-                    .icon(() -> new ItemStack(CampedItems.LANTERN_OIL.get()))
+                    .icon(() -> new ItemStack(CampedBurnableItem.LANTERN_OIL.get()))
                     .displayItems(((parameters, output) -> {
                         //ITEMS
-                        output.accept(CampedItems.LANTERN_OIL);
+                        output.accept(CampedBurnableItem.LANTERN_OIL);
+                        output.accept(CampedBurnableItem.SUNFLOWER_OIL);
                         output.accept(CampedItems.FISHING_NET);
                         output.accept(CampedItems.TWIG);
+                        output.accept(CampedItems.ROPE);
+                        output.accept(CampedItems.WOODEN_BEER_MUG);
                     })).build());
 
     public static final Supplier<CreativeModeTab> CAMPED_BAIT = CREATIVE_MODE_TABS.register("camped_bait",
@@ -39,6 +42,19 @@ public class CampedCreativeModeTabs {
 
                         // ITEMS
                         output.accept(CampedFishingBait.WORM);
+                    })).build());
+
+    public static final Supplier<CreativeModeTab> CAMPED_EDIBLES = CREATIVE_MODE_TABS.register("camped_edibles",
+            () -> CreativeModeTab.builder()
+                    .title(Component.translatable("creative.camped.camped_edibles"))
+                    .icon(() -> new ItemStack(CampedFood.MARSHMALLOW_ON_A_TWIG.get()))
+                    .displayItems(((parameters, output) -> {
+                        // FOOD
+                        output.accept(CampedFood.MARSHMALLOW);
+                        output.accept(CampedFood.MARSHMALLOW_ON_A_TWIG);
+
+                        // DRINK
+                        output.accept(CampedFood.WOODEN_MUG_OF_BEER);
                     })).build());
 
     public static void register(IEventBus eventBus) {

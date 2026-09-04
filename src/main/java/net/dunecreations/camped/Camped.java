@@ -1,10 +1,7 @@
 package net.dunecreations.camped;
 
 import net.dunecreations.camped.block.custom.CampedBaitCrate;
-import net.dunecreations.camped.item.CampedCreativeModeTabs;
-import net.dunecreations.camped.item.CampedFishingBait;
-import net.dunecreations.camped.item.CampedFood;
-import net.dunecreations.camped.item.CampedItems;
+import net.dunecreations.camped.item.*;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -58,6 +55,7 @@ public class Camped {
         CampedFishingBait.register(modEventBus);
         CampedBaitCrate.register(modEventBus);
         CampedFood.register(modEventBus);
+        CampedBurnableItem.register(modEventBus);
 
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);
@@ -73,7 +71,8 @@ public class Camped {
     // Add the example block item to the building blocks tab
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
         if (event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
-            event.accept(CampedItems.LANTERN_OIL);
+            event.accept(CampedBurnableItem.LANTERN_OIL);
+            event.accept(CampedBurnableItem.SUNFLOWER_OIL);
         }
     }
 

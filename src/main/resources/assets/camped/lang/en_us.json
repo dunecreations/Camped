@@ -1,6 +1,7 @@
 {
   "itemGroup.camped": "Camped",
   "itemGroup.camped_bait": "Camped Bait",
+  "itemGroup.camped_edibles": "Camped Edibles",
 
   "item.camped.lantern_oil": "Lantern Oil",
   "item.camped.fishing_net": "Fishing Net",

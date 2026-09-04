@@ -26,6 +26,8 @@ public class CPTags {
         public static final TagKey<Item> COMMON_BAIT = createTag("common_bait");
         public static final TagKey<Item> RARE_BAIT = createTag("rare_bait");
 
+        public static final TagKey<Item> OIL = createTag("oil");
+
 
 
         private static TagKey<Item> createTag(String name) {
