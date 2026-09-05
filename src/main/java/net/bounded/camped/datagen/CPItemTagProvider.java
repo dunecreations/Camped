@@ -1,0 +1,55 @@
+package net.bounded.camped.datagen;
+
+import net.bounded.camped.Camped;
+import net.bounded.camped.block.util.CPTags;
+import net.bounded.camped.item.CampedBurnableItem;
+import net.bounded.camped.item.CampedFishingBait;
+import net.minecraft.core.HolderLookup;
+import net.minecraft.data.PackOutput;
+import net.minecraft.data.tags.ItemTagsProvider;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.level.block.Block;
+import net.neoforged.neoforge.common.data.ExistingFileHelper;
+import org.jetbrains.annotations.Nullable;
+
+import java.util.concurrent.CompletableFuture;
+
+public class CPItemTagProvider extends ItemTagsProvider {
+    public CPItemTagProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider,
+                              CompletableFuture<TagLookup<Block>> blockTags, @Nullable ExistingFileHelper existingFileHelper) {
+        super(output, lookupProvider, blockTags, Camped.MOD_ID, existingFileHelper);
+    }
+
+    @Override
+    protected void addTags(HolderLookup.Provider provider) {
+        tag(CPTags.Items.FISHING_BAIT)
+                .addTag(CPTags.Items.COMMON_BAIT)
+                .addTag(CPTags.Items.RARE_BAIT);
+
+        tag(CPTags.Items.SPIDER)
+                .add(CampedFishingBait.SPIDER.get())
+                .add(CampedFishingBait.CAVE_SPIDER.get())
+                .add(CampedFishingBait.TARANTULA.get())
+                .add(CampedFishingBait.WOLF_SPIDER.get());
+
+        tag(CPTags.Items.COMMON_BAIT)
+                .add(CampedFishingBait.WORM.get())
+                .add(CampedFishingBait.BEETLE.get())
+                .add(CampedFishingBait.HOUSEFLY.get())
+                .add(CampedFishingBait.MAGGOT.get())
+                .add(CampedFishingBait.SEAWEED.get())
+                .add(CampedFishingBait.MINNOW.get())
+                .add(CampedFishingBait.FISH_HEAD.get())
+                .add(CampedFishingBait.CRICKET.get());
+
+        tag(CPTags.Items.RARE_BAIT)
+                .add(CampedFishingBait.BAT.get())
+                .add(Items.EGG)
+                .add(CampedFishingBait.FISH_EGGS.get())
+                .addTag(CPTags.Items.SPIDER);
+
+        tag(CPTags.Items.OIL)
+                .add(CampedBurnableItem.LANTERN_OIL.get())
+                .add(CampedBurnableItem.SUNFLOWER_OIL.get());
+    }
+}
