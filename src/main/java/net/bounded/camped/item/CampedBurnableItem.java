@@ -13,6 +13,8 @@ public class CampedBurnableItem {
             () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> SUNFLOWER_OIL = BURNABLEITEM.register("sunflower_oil",
             () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> OLIVE_OIL = BURNABLEITEM.register("olive_oil",
+            () -> new Item(new Item.Properties()));
 
 
     public static void register(IEventBus eventBus) {
