@@ -8,21 +8,21 @@
           "type": "minecraft:tag",
           "expand": true,
           "name": "camped:common_bait",
-          "weight": 20
+          "weight": 85
         },
         {
           "type": "minecraft:tag",
           "expand": true,
           "name": "camped:rare_bait",
-          "weight": 80
+          "weight": 15
         }
       ],
       "rolls": {
         "type": "minecraft:uniform",
-        "max": 3.0,
+        "max": 5.0,
         "min": 1.0
       }
     }
   ],
-  "random_sequence": "camped:blocks/rare_bait_crate"
+  "random_sequence": "camped:blocks/wooden_bait_crate"
 }

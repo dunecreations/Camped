@@ -17,10 +17,10 @@ public class CampedBaitCrate {
     public static final DeferredRegister.Blocks BAITCRATE = DeferredRegister.createBlocks(Camped.MOD_ID);
 
 
-    public static final DeferredBlock<Block> COMMON_BAIT_CRATE = registerBlock("common_bait_crate",
+    public static final DeferredBlock<Block> WOODEN_BAIT_CRATE = registerBlock("wooden_bait_crate",
             () -> new Block(BlockBehaviour.Properties.of()
                     .sound(SoundType.WOOD).strength(2.4F)));
-    public static final DeferredBlock<Block> RARE_BAIT_CRATE = registerBlock("rare_bait_crate",
+    public static final DeferredBlock<Block> STONE_BAIT_CRATE = registerBlock("stone_bait_crate",
             () -> new Block(BlockBehaviour.Properties.of()
                     .sound(SoundType.STONE).strength(2.4F)));
 

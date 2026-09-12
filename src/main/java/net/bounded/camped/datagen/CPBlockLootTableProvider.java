@@ -45,13 +45,13 @@ public class CPBlockLootTableProvider extends BlockLootSubProvider {
 //                                .add(TagEntry.expandTag(CPTags.Items.COMMON_BAIT))));
 
 
-        this.add(CampedBaitCrate.COMMON_BAIT_CRATE.get(),
+        this.add(CampedBaitCrate.WOODEN_BAIT_CRATE.get(),
                 block -> LootTable.lootTable().withPool(
                         LootPool.lootPool()
                                 .setRolls(UniformGenerator.between(1.0F, 5.0F))
                                 .add(TagEntry.expandTag(CPTags.Items.COMMON_BAIT).setWeight(85))
                                 .add(TagEntry.expandTag(CPTags.Items.RARE_BAIT).setWeight(15))));
-        this.add(CampedBaitCrate.RARE_BAIT_CRATE.get(),
+        this.add(CampedBaitCrate.STONE_BAIT_CRATE.get(),
                 block -> LootTable.lootTable().withPool(
                         LootPool.lootPool()
                                 .setRolls(UniformGenerator.between(1.0F, 3.0F))

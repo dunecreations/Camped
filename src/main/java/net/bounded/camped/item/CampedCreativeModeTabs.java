@@ -1,6 +1,8 @@
 package net.bounded.camped.item;
 
 import net.bounded.camped.Camped;
+import net.bounded.camped.block.CampedBlocks;
+import net.bounded.camped.block.CampedNaturalBlocks;
 import net.bounded.camped.block.custom.CampedBaitCrate;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
@@ -21,9 +23,20 @@ public class CampedCreativeModeTabs {
                     .title(Component.translatable("creative.camped.camped"))
                     .icon(() -> new ItemStack(CampedBurnableItem.LANTERN_OIL.get()))
                     .displayItems(((parameters, output) -> {
+                        //BLOCKS
+                        output.accept(CampedNaturalBlocks.ASPEN_LOG.get());
+                        output.accept(CampedNaturalBlocks.STRIPPED_ASPEN_LOG.get());
+                        output.accept(CampedBlocks.ASPEN_PLANKS.get());
+                        output.accept(CampedBlocks.ASPEN_SLAB.get());
+                        output.accept(CampedBlocks.ASPEN_STAIRS.get());
+                        output.accept(CampedBlocks.ASPEN_FENCE.get());
+                        output.accept(CampedBlocks.ASPEN_DOOR.get());
+                        output.accept(CampedBlocks.ASPEN_TRAPDOOR.get());
+
                         //ITEMS
                         output.accept(CampedBurnableItem.LANTERN_OIL.get());
                         output.accept(CampedBurnableItem.SUNFLOWER_OIL.get());
+                        output.accept(CampedBurnableItem.OLIVE_OIL.get());
                         output.accept(CampedItems.FISHING_NET.get());
                         output.accept(CampedItems.TWIG.get());
                         output.accept(CampedItems.ROPE.get());
@@ -36,8 +49,8 @@ public class CampedCreativeModeTabs {
                     .icon(() -> new ItemStack(CampedFishingBait.WORM.get()))
                     .displayItems(((parameters, output) -> {
                         // BLOCKS
-                        output.accept(CampedBaitCrate.COMMON_BAIT_CRATE.get());
-                        output.accept(CampedBaitCrate.RARE_BAIT_CRATE.get());
+                        output.accept(CampedBaitCrate.WOODEN_BAIT_CRATE.get());
+                        output.accept(CampedBaitCrate.STONE_BAIT_CRATE.get());
 
                         // ITEMS
                         output.accept(CampedFishingBait.WORM.get());

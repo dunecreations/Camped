@@ -1,6 +1,9 @@
 package net.bounded.camped;
 
+import net.bounded.camped.block.CampedBlocks;
 import net.minecraft.client.Minecraft;
+import net.minecraft.client.renderer.ItemBlockRenderTypes;
+import net.minecraft.client.renderer.RenderType;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.ModContainer;
@@ -27,5 +30,10 @@ public class CampedClient {
         // Some client setup code
         Camped.LOGGER.info("HELLO FROM CLIENT SETUP");
         Camped.LOGGER.info("MINECRAFT NAME >> {}", Minecraft.getInstance().getUser().getName());
+
+        event.enqueueWork(() -> {
+            ItemBlockRenderTypes.setRenderLayer(CampedBlocks.ASPEN_DOOR.get(), RenderType.cutout());
+            ItemBlockRenderTypes.setRenderLayer(CampedBlocks.ASPEN_TRAPDOOR.get(), RenderType.cutout());
+        });
     }
 }

@@ -1,5 +1,7 @@
 package net.bounded.camped;
 
+import net.bounded.camped.block.CampedBlocks;
+import net.bounded.camped.block.CampedNaturalBlocks;
 import net.bounded.camped.block.custom.CampedBaitCrate;
 import net.bounded.camped.item.*;
 import org.slf4j.Logger;
@@ -41,6 +43,8 @@ public class Camped {
         CampedBaitCrate.register(modEventBus);
         CampedFood.register(modEventBus);
         CampedBurnableItem.register(modEventBus);
+        CampedNaturalBlocks.regsiter(modEventBus);
+        CampedBlocks.register(modEventBus);
 
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);

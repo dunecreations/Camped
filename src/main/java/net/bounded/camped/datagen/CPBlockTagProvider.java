@@ -1,6 +1,7 @@
 package net.bounded.camped.datagen;
 
 import net.bounded.camped.Camped;
+import net.bounded.camped.block.CampedBlocks;
 import net.bounded.camped.block.custom.CampedBaitCrate;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
@@ -22,9 +23,14 @@ public class CPBlockTagProvider extends BlockTagsProvider {
 //                .add(CampedItems.LANTERN_OIL.get());
 
         tag(BlockTags.MINEABLE_WITH_AXE)
-                .add(CampedBaitCrate.COMMON_BAIT_CRATE.get());
+                .add(CampedBaitCrate.WOODEN_BAIT_CRATE.get());
 
         tag(BlockTags.MINEABLE_WITH_PICKAXE)
-                .add(CampedBaitCrate.RARE_BAIT_CRATE.get());
+                .add(CampedBaitCrate.STONE_BAIT_CRATE.get());
+
+        tag(BlockTags.FENCES)
+                .add(CampedBlocks.ASPEN_FENCE.get());
+        tag(BlockTags.WOODEN_FENCES)
+                .add(CampedBlocks.ASPEN_FENCE.get());
     }
 }
