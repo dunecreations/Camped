@@ -38,6 +38,10 @@ public class CPFlammableRotatedPillarBlock extends  RotatedPillarBlock {
             if(state.is(CampedNaturalBlocks.ASPEN_LOG)){
                 return CampedNaturalBlocks.STRIPPED_ASPEN_LOG.get().defaultBlockState().setValue(AXIS, state.getValue(AXIS));
             }
+
+            if(state.is(CampedNaturalBlocks.ASPEN_WOOD)){
+                return CampedNaturalBlocks.STRIPPED_ASPEN_WOOD.get().defaultBlockState().setValue(AXIS, state.getValue(AXIS));
+            }
         }
 
         return super.getToolModifiedState(state, context, itemAbility, simulate);

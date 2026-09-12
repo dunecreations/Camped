@@ -21,6 +21,10 @@ public class CampedNaturalBlocks {
             () -> new CPFlammableRotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.BIRCH_LOG)));
     public static final DeferredBlock<Block> STRIPPED_ASPEN_LOG = registerNaturalBlock("stripped_aspen_log",
             () -> new CPFlammableRotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STRIPPED_BIRCH_LOG)));
+    public static final DeferredBlock<Block> ASPEN_WOOD = registerNaturalBlock("aspen_wood",
+            () -> new CPFlammableRotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.BIRCH_WOOD)));
+    public static final DeferredBlock<Block> STRIPPED_ASPEN_WOOD = registerNaturalBlock("stripped_aspen_wood",
+            () -> new CPFlammableRotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STRIPPED_BIRCH_WOOD)));
 
 
     private static <T extends Block> DeferredBlock<T> registerNaturalBlock(String name, Supplier<T> block) {

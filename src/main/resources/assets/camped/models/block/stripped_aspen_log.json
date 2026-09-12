@@ -1,0 +1,11 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "north": "camped:block/stripped_aspen_log_side",
+    "south": "camped:block/stripped_aspen_log_side",
+    "east": "camped:block/stripped_aspen_log_side",
+    "west": "camped:block/stripped_aspen_log_side",
+    "up": "camped:block/stripped_aspen_log_top",
+    "down": "camped:block/stripped_aspen_log_top"
+  }
+}
