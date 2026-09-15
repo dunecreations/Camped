@@ -1,6 +1,9 @@
 package net.bounded.camped.datagen;
 
+import net.bounded.camped.block.CampedBlocks;
+import net.bounded.camped.block.CampedNaturalBlocks;
 import net.bounded.camped.block.custom.CampedBaitCrate;
+import net.bounded.camped.block.custom.CampedSaplingBlocks;
 import net.bounded.camped.block.util.CPTags;
 import net.minecraft.core.Holder;
 import net.minecraft.core.HolderLookup;
@@ -13,6 +16,7 @@ import net.minecraft.world.level.storage.loot.entries.TagEntry;
 import net.minecraft.world.level.storage.loot.providers.number.UniformGenerator;
 
 import java.util.Set;
+import java.util.stream.Stream;
 
 public class CPBlockLootTableProvider extends BlockLootSubProvider {
     protected CPBlockLootTableProvider(HolderLookup.Provider registries) {
@@ -45,24 +49,53 @@ public class CPBlockLootTableProvider extends BlockLootSubProvider {
 //                                .add(TagEntry.expandTag(CPTags.Items.COMMON_BAIT))));
 
 
-        this.add(CampedBaitCrate.WOODEN_BAIT_CRATE.get(),
+        add(CampedBaitCrate.WOODEN_BAIT_CRATE.get(),
                 block -> LootTable.lootTable().withPool(
                         LootPool.lootPool()
                                 .setRolls(UniformGenerator.between(1.0F, 5.0F))
                                 .add(TagEntry.expandTag(CPTags.Items.COMMON_BAIT).setWeight(85))
                                 .add(TagEntry.expandTag(CPTags.Items.RARE_BAIT).setWeight(15))));
-        this.add(CampedBaitCrate.STONE_BAIT_CRATE.get(),
+        add(CampedBaitCrate.STONE_BAIT_CRATE.get(),
                 block -> LootTable.lootTable().withPool(
                         LootPool.lootPool()
                                 .setRolls(UniformGenerator.between(1.0F, 3.0F))
                                 .add(TagEntry.expandTag(CPTags.Items.COMMON_BAIT).setWeight(20))
                                 .add(TagEntry.expandTag(CPTags.Items.RARE_BAIT).setWeight(80))
                 ));
+
+
+        dropSelf(CampedNaturalBlocks.ASPEN_LOG.get());
+        dropSelf(CampedNaturalBlocks.ASPEN_WOOD.get());
+        dropSelf(CampedNaturalBlocks.STRIPPED_ASPEN_LOG.get());
+        dropSelf(CampedNaturalBlocks.STRIPPED_ASPEN_WOOD.get());
+        dropSelf(CampedSaplingBlocks.ASPEN_SAPLING.get());
+
+        dropSelf((CampedBlocks.ASPEN_PLANKS.get()));
+        dropSelf((CampedBlocks.ASPEN_SLAB.get()));
+        dropSelf((CampedBlocks.ASPEN_STAIRS.get()));
+        dropSelf((CampedBlocks.ASPEN_FENCE.get()));
+        dropSelf((CampedBlocks.ASPEN_FENCE_GATE.get()));
+        dropSelf((CampedBlocks.ASPEN_BUTTON.get()));
+        dropSelf((CampedBlocks.ASPEN_PRESSURE_PLATE.get()));
+        dropSelf((CampedBlocks.ASPEN_DOOR.get()));
+        dropSelf((CampedBlocks.ASPEN_TRAPDOOR.get()));
+
+        add(CampedNaturalBlocks.ASPEN_LEAVES.get(), block ->
+                createLeavesDrops(block, CampedSaplingBlocks.ASPEN_SAPLING.get(), NORMAL_LEAVES_SAPLING_CHANCES));
     }
 
     @Override
     protected Iterable<Block> getKnownBlocks() {
-        return CampedBaitCrate.BAITCRATE.getEntries().stream().map(Holder::value)::iterator;
+        // Collect entries from all your block registries
+        return Stream.of(
+                        CampedBaitCrate.BAITCRATE,
+                        CampedNaturalBlocks.NATURALBLOCK,
+                        CampedBlocks.BLOCK,
+                        CampedSaplingBlocks.SAPLINGBLOCK
+                )
+                .flatMap(deferredRegister -> deferredRegister.getEntries().stream())
+                .map(Holder::value)
+                .toList();
     }
 
 }

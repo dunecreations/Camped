@@ -1,6 +1,7 @@
 package net.bounded.camped.item;
 
 import net.bounded.camped.Camped;
+import net.bounded.camped.item.special.CampedFoodProperties;
 import net.minecraft.world.item.Item;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredItem;

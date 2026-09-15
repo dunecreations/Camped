@@ -33,6 +33,10 @@ public class DataGenerators {
 
         generator.addProvider(event.includeServer(), new CPDataMapProvider(packOutput, lookupProvider));
 
+        generator.addProvider(event.includeClient(), new CPItemModelProvider(packOutput, existingFileHelper));
         generator.addProvider(event.includeClient(), new CPBlockStateProvider(packOutput, existingFileHelper));
+
+        generator.addProvider(event.includeServer(), new CPDatapackProvider(packOutput, lookupProvider));
+
     }
 }

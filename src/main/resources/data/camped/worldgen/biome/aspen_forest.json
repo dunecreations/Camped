@@ -7,8 +7,8 @@
     "fog_color": 12638463,
     "water_color": 4159204,
     "water_fog_color": 329011,
-    "grass_color": 752921,
-    "foliage_color": 16756224
+    "grass_color": 16749056,
+    "foliage_color": 16777215
   },
   "spawners": {
     "creature": [
@@ -20,9 +20,9 @@
       },
       {
         "type": "minecraft:pig",
-        "maxCount": 100,
-        "minCount": 38,
-        "weight": 88
+        "maxCount": 1,
+        "minCount": 3,
+        "weight": 8
       },
       {
         "type": "minecraft:sheep",

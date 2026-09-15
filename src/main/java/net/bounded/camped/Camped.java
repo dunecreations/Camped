@@ -3,7 +3,10 @@ package net.bounded.camped;
 import net.bounded.camped.block.CampedBlocks;
 import net.bounded.camped.block.CampedNaturalBlocks;
 import net.bounded.camped.block.custom.CampedBaitCrate;
+import net.bounded.camped.block.custom.CampedSaplingBlocks;
 import net.bounded.camped.item.*;
+import net.bounded.camped.worldgen.CPOverworldRegion;
+import net.minecraft.resources.ResourceLocation;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -18,6 +21,7 @@ import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
 import net.neoforged.neoforge.event.server.ServerStartingEvent;
+import terrablender.api.Regions;
 
 // The value here should match an entry in the META-INF/neoforge.mods.toml file
 @Mod(Camped.MOD_ID)
@@ -45,6 +49,7 @@ public class Camped {
         CampedBurnableItem.register(modEventBus);
         CampedNaturalBlocks.regsiter(modEventBus);
         CampedBlocks.register(modEventBus);
+        CampedSaplingBlocks.register(modEventBus);
 
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);
@@ -54,7 +59,9 @@ public class Camped {
     }
 
     private void commonSetup(FMLCommonSetupEvent event) {
-
+        event.enqueueWork(() -> {
+            Regions.register(new CPOverworldRegion(ResourceLocation.fromNamespaceAndPath(MOD_ID, "aspen_forest_region"), 5));
+        });
     }
 
     // Add the example block item to the building blocks tab

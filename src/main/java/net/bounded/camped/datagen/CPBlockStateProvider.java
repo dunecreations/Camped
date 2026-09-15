@@ -2,7 +2,14 @@ package net.bounded.camped.datagen;
 
 import net.bounded.camped.Camped;
 import net.bounded.camped.block.CampedBlocks;
+import net.bounded.camped.block.CampedNaturalBlocks;
+import net.bounded.camped.block.custom.CampedSaplingBlocks;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.data.PackOutput;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.LeavesBlock;
+import net.minecraft.world.level.block.RotatedPillarBlock;
 import net.neoforged.neoforge.client.model.generators.BlockStateProvider;
 import net.neoforged.neoforge.client.model.generators.ModelFile;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
@@ -15,6 +22,8 @@ public class CPBlockStateProvider extends BlockStateProvider {
 
     @Override
     protected void registerStatesAndModels() {
+        blockWithItem(CampedBlocks.ASPEN_PLANKS);
+
         stairsBlock(CampedBlocks.ASPEN_STAIRS.get(), blockTexture(CampedBlocks.ASPEN_PLANKS.get()));
         slabBlock(CampedBlocks.ASPEN_SLAB.get(), blockTexture(CampedBlocks.ASPEN_PLANKS.get()), blockTexture(CampedBlocks.ASPEN_PLANKS.get()));
 
@@ -27,11 +36,38 @@ public class CPBlockStateProvider extends BlockStateProvider {
         doorBlockWithRenderType(CampedBlocks.ASPEN_DOOR.get(), modLoc("block/aspen_door_bottom"), modLoc("block/aspen_door_top"), "cutout");
         trapdoorBlockWithRenderType(CampedBlocks.ASPEN_TRAPDOOR.get(), modLoc("block/aspen_trapdoor"), true, "cutout");
 
+        logBlock(((RotatedPillarBlock) CampedNaturalBlocks.ASPEN_LOG.get()));
+        axisBlock((RotatedPillarBlock) CampedNaturalBlocks.ASPEN_WOOD.get(), blockTexture(CampedNaturalBlocks.ASPEN_LOG.get()), blockTexture(CampedNaturalBlocks.ASPEN_LOG.get()));
+        logBlock(((RotatedPillarBlock) CampedNaturalBlocks.STRIPPED_ASPEN_LOG.get()));
+        axisBlock((RotatedPillarBlock) CampedNaturalBlocks.STRIPPED_ASPEN_WOOD.get(), blockTexture(CampedNaturalBlocks.STRIPPED_ASPEN_LOG.get()), blockTexture(CampedNaturalBlocks.STRIPPED_ASPEN_LOG.get()));
+
+        leavesBlock(CampedNaturalBlocks.ASPEN_LEAVES);
+        saplingBlock(CampedSaplingBlocks.ASPEN_SAPLING);
+
         blockItem(CampedBlocks.ASPEN_STAIRS);
         blockItem(CampedBlocks.ASPEN_SLAB);
         blockItem(CampedBlocks.ASPEN_PRESSURE_PLATE);
         blockItem(CampedBlocks.ASPEN_FENCE_GATE);
         blockItem(CampedBlocks.ASPEN_TRAPDOOR, "_bottom");
+
+
+        blockItem(CampedNaturalBlocks.ASPEN_LOG);
+        blockItem(CampedNaturalBlocks.ASPEN_WOOD);
+        blockItem(CampedNaturalBlocks.STRIPPED_ASPEN_LOG);
+        blockItem(CampedNaturalBlocks.STRIPPED_ASPEN_WOOD);
+
+        blockItem(CampedNaturalBlocks.ASPEN_LEAVES);
+    }
+
+    private void saplingBlock(DeferredBlock<Block> blockRegistryObject) {
+        simpleBlock(blockRegistryObject.get(),
+                models().cross(BuiltInRegistries.BLOCK.getKey(blockRegistryObject.get()).getPath(), blockTexture(blockRegistryObject.get())).renderType("cutout"));
+    }
+
+    private void leavesBlock(DeferredBlock<LeavesBlock> blockRegistryObject) {
+        simpleBlockWithItem(blockRegistryObject.get(),
+                models().singleTexture(BuiltInRegistries.BLOCK.getKey(blockRegistryObject.get()).getPath(), ResourceLocation.parse("minecraft:block/leaves"),
+                        "all", blockTexture(blockRegistryObject.get())).renderType("cutout"));
     }
 
     private void blockWithItem(DeferredBlock<?> deferredBlock) {
@@ -39,10 +75,10 @@ public class CPBlockStateProvider extends BlockStateProvider {
     }
 
     private void blockItem(DeferredBlock<?> deferredBlock) {
-        simpleBlockItem(deferredBlock.get(), new ModelFile.UncheckedModelFile("camped:block/" + deferredBlock.getId().getPath()));
+        itemModels().withExistingParent(deferredBlock.getId().getPath(), modLoc("block/" + deferredBlock.getId().getPath()));
     }
 
     private void blockItem(DeferredBlock<?> deferredBlock, String appendix) {
-        simpleBlockItem(deferredBlock.get(), new ModelFile.UncheckedModelFile("camped:block/" + deferredBlock.getId().getPath() + appendix));
+        itemModels().withExistingParent(deferredBlock.getId().getPath(), modLoc("block/" + deferredBlock.getId().getPath() + appendix));
     }
 }

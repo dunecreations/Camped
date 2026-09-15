@@ -1,4 +1,4 @@
-package net.bounded.camped.item;
+package net.bounded.camped.item.special;
 
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;

@@ -1,12 +1,16 @@
 package net.bounded.camped.datagen;
 
 import net.bounded.camped.Camped;
+import net.bounded.camped.block.CampedBlocks;
+import net.bounded.camped.block.CampedNaturalBlocks;
 import net.bounded.camped.block.util.CPTags;
 import net.bounded.camped.item.CampedBurnableItem;
 import net.bounded.camped.item.CampedFishingBait;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.tags.ItemTagsProvider;
+import net.minecraft.tags.BlockTags;
+import net.minecraft.tags.ItemTags;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Block;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
@@ -51,5 +55,14 @@ public class CPItemTagProvider extends ItemTagsProvider {
         tag(CPTags.Items.OIL)
                 .add(CampedBurnableItem.LANTERN_OIL.get())
                 .add(CampedBurnableItem.SUNFLOWER_OIL.get());
+
+        tag(ItemTags.LOGS_THAT_BURN)
+                .add(CampedNaturalBlocks.ASPEN_LOG.get().asItem())
+                .add(CampedNaturalBlocks.ASPEN_WOOD.get().asItem())
+                .add(CampedNaturalBlocks.STRIPPED_ASPEN_LOG.get().asItem())
+                .add(CampedNaturalBlocks.STRIPPED_ASPEN_WOOD.get().asItem());
+
+        tag(ItemTags.PLANKS)
+                .add(CampedBlocks.ASPEN_PLANKS.get().asItem());
     }
 }
