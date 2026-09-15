@@ -28,12 +28,12 @@ public class CPOverworldRegion extends Region {
 
         // Target inland parameters so it won't spawn in oceans
         new ParameterPointListBuilder()
-                .temperature(Temperature.span(Temperature.NEUTRAL, Temperature.COOL))
-                .humidity(Humidity.span(Humidity.NEUTRAL, Humidity.HUMID))
-                .continentalness(Continentalness.INLAND)
-                .erosion(Erosion.EROSION_0, Erosion.EROSION_2)
+                .temperature(Temperature.span(Temperature.NEUTRAL, Temperature.NEUTRAL))
+                .humidity(Humidity.span(Humidity.NEUTRAL, Humidity.NEUTRAL))
+                .continentalness(Continentalness.NEAR_INLAND)
+                .erosion(Erosion.EROSION_4, Erosion.EROSION_4)
                 .depth(Depth.SURFACE)
-                .weirdness(Weirdness.MID_SLICE_NORMAL_ASCENDING, Weirdness.MID_SLICE_NORMAL_DESCENDING)
+                .weirdness(Weirdness.MID_SLICE_NORMAL_DESCENDING, Weirdness.MID_SLICE_NORMAL_DESCENDING)
                 .build().forEach(point -> builder.add(point, ASPEN_FOREST));
 
         // Add points to the mapper
