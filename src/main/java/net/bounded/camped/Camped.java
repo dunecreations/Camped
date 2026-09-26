@@ -1,11 +1,11 @@
 package net.bounded.camped;
 
-import net.bounded.camped.block.CampedBlocks;
-import net.bounded.camped.block.CampedNaturalBlocks;
-import net.bounded.camped.block.custom.CampedBaitCrate;
-import net.bounded.camped.block.custom.CampedSaplingBlocks;
-import net.bounded.camped.item.*;
-import net.bounded.camped.worldgen.CPOverworldRegion;
+import net.bounded.camped.common.block.*;
+import net.bounded.camped.common.block.plant.CampedPlantBlocks;
+import net.bounded.camped.common.block.plant.CampedSaplingBlocks;
+import net.bounded.camped.common.init.CampedFeatures;
+import net.bounded.camped.common.item.*;
+import net.bounded.camped.common.worldgen.CPOverworldRegion;
 import net.minecraft.resources.ResourceLocation;
 import org.slf4j.Logger;
 
@@ -50,6 +50,9 @@ public class Camped {
         CampedNaturalBlocks.regsiter(modEventBus);
         CampedBlocks.register(modEventBus);
         CampedSaplingBlocks.register(modEventBus);
+        CampedFeatures.register(modEventBus);
+        CampedPlantBlocks.register(modEventBus);
+        CampedSeedItems.register(modEventBus);
 
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);

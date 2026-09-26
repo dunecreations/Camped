@@ -1,7 +1,8 @@
 package net.bounded.camped;
 
-import net.bounded.camped.block.CampedBlocks;
-import net.bounded.camped.block.CampedNaturalBlocks;
+import net.bounded.camped.common.block.CampedBlocks;
+import net.bounded.camped.common.block.CampedNaturalBlocks;
+import net.bounded.camped.common.block.plant.CampedPlantBlocks;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.ItemBlockRenderTypes;
 import net.minecraft.client.renderer.RenderType;
@@ -36,6 +37,8 @@ public class CampedClient {
             ItemBlockRenderTypes.setRenderLayer(CampedBlocks.ASPEN_DOOR.get(), RenderType.cutout());
             ItemBlockRenderTypes.setRenderLayer(CampedBlocks.ASPEN_TRAPDOOR.get(), RenderType.cutout());
             ItemBlockRenderTypes.setRenderLayer(CampedNaturalBlocks.ASPEN_LEAVES.get(), RenderType.cutout());
+
+            ItemBlockRenderTypes.setRenderLayer(CampedPlantBlocks.SPRING_ONIONS.get(), RenderType.cutout());
         });
     }
 }

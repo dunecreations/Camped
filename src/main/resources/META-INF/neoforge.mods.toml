@@ -89,9 +89,16 @@ A Camping Mod.
     side="BOTH"
 
 [[dependencies.${mod_id}]]
+    modId = "glitchcore"
+    type = "required"
+    versionRange = "[2.1.0.0,)"
+    ordering = "AFTER"
+    side = "BOTH"
+
+[[dependencies.${mod_id}]]
     modId = "terrablender"
     type = "required"
-    versionRange = "[4.0.0.0,)"
+    versionRange = "[4.1.0.8,)"
     ordering = "AFTER"
     side = "BOTH"
 

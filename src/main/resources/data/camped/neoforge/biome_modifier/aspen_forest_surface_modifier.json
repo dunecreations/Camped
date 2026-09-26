@@ -3,7 +3,7 @@
   "biomes": "camped:aspen_forest",
   "features": [
     "minecraft:flower_plains",
-    "camped:aspen",
+    "camped:trees_aspen_forest",
     "minecraft:flower_forest_flowers",
     "minecraft:forest_flowers"
   ],

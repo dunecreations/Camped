@@ -1,0 +1,9 @@
+/*******************************************************************************
+ * Copyright 2023, the Glitchfiend Team.
+ * All rights reserved.
+ ******************************************************************************/
+package net.bounded.camped.common.api;
+
+public class CPAPICopyOfBOPAPI {
+    public static final String MOD_ID = "camped";
+}
