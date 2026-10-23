@@ -20,6 +20,8 @@ public class CampedSaplingBlocks {
 
     public static final DeferredBlock<Block> ASPEN_SAPLING = registerBlock("aspen_sapling",
             () -> new SaplingBlock(CampedTreeGrowers.ASPEN, BlockBehaviour.Properties.ofFullCopy(Blocks.BIRCH_SAPLING)));
+    public static final DeferredBlock<Block> RED_OAK_SAPLING = registerBlock("red_oak_sapling",
+            () -> new SaplingBlock(CampedTreeGrowers.RED_OAK, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SAPLING)));
 
 
     private static <T extends Block> DeferredBlock<T> registerBlock(String name, Supplier<T> block) {
