@@ -9,4 +9,6 @@ import java.util.Optional;
 public class CampedTreeGrowers {
     public static final TreeGrower ASPEN = new TreeGrower(Camped.MOD_ID + ":aspen",
             Optional.empty(), Optional.of(CPConfiguredFeatures.ASPEN_KEY), Optional.empty());
+    public static final TreeGrower RED_OAK = new TreeGrower(Camped.MOD_ID + ":red_oak",
+            Optional.empty(), Optional.of(CPConfiguredFeatures.RED_OAK_KEY), Optional.empty());
 }
