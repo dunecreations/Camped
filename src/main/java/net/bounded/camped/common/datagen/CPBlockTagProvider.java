@@ -5,6 +5,7 @@ import net.bounded.camped.common.block.CampedBlocks;
 import net.bounded.camped.common.block.CampedNaturalBlocks;
 import net.bounded.camped.common.block.CampedBaitCrate;
 import net.bounded.camped.common.block.plant.CampedSaplingBlocks;
+import net.bounded.camped.common.block.util.CPTags;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.tags.BlockTags;
@@ -21,11 +22,18 @@ public class CPBlockTagProvider extends BlockTagsProvider {
 
     @Override
     protected void addTags(HolderLookup.Provider provider) {
-//        tag(CPTags.Items.FISHING_BAIT)
-//                .add(CampedItems.LANTERN_OIL.get());
+        tag(CPTags.Blocks.AUTUMN_LEAVES)
+                .add(CampedNaturalBlocks.ORANGE_OAK_LEAVES.get())
+                .add(CampedNaturalBlocks.YELLOW_OAK_LEAVES.get());
+
+        tag(BlockTags.LEAVES)
+                .add(CampedNaturalBlocks.RED_OAK_LEAVES.get())
+                .addTag(CPTags.Blocks.AUTUMN_LEAVES);
 
         tag(BlockTags.SAPLINGS)
-                .add(CampedSaplingBlocks.ASPEN_SAPLING.get());
+                .add(CampedSaplingBlocks.ASPEN_SAPLING.get())
+                .add(CampedSaplingBlocks.RED_OAK_SAPLING.get())
+                .add(CampedSaplingBlocks.AUTUMN_OAK_SAPLING.get());
 
         tag(BlockTags.LOGS_THAT_BURN)
                 .add(CampedNaturalBlocks.ASPEN_LOG.get())

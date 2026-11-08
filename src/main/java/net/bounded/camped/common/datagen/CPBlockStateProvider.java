@@ -42,7 +42,13 @@ public class CPBlockStateProvider extends BlockStateProvider {
         axisBlock((RotatedPillarBlock) CampedNaturalBlocks.STRIPPED_ASPEN_WOOD.get(), blockTexture(CampedNaturalBlocks.STRIPPED_ASPEN_LOG.get()), blockTexture(CampedNaturalBlocks.STRIPPED_ASPEN_LOG.get()));
 
         leavesBlock(CampedNaturalBlocks.ASPEN_LEAVES);
+        leavesBlock(CampedNaturalBlocks.RED_OAK_LEAVES);
+        leavesBlock(CampedNaturalBlocks.ORANGE_OAK_LEAVES);
+        leavesBlock(CampedNaturalBlocks.YELLOW_OAK_LEAVES);
+
         saplingBlock(CampedSaplingBlocks.ASPEN_SAPLING);
+        saplingBlock(CampedSaplingBlocks.RED_OAK_SAPLING);
+        saplingBlock(CampedSaplingBlocks.AUTUMN_OAK_SAPLING);
 
         blockItem(CampedBlocks.ASPEN_STAIRS);
         blockItem(CampedBlocks.ASPEN_SLAB);
@@ -57,6 +63,9 @@ public class CPBlockStateProvider extends BlockStateProvider {
         blockItem(CampedNaturalBlocks.STRIPPED_ASPEN_WOOD);
 
         blockItem(CampedNaturalBlocks.ASPEN_LEAVES);
+        blockItem(CampedNaturalBlocks.RED_OAK_LEAVES);
+        blockItem(CampedNaturalBlocks.ORANGE_OAK_LEAVES);
+        blockItem(CampedNaturalBlocks.YELLOW_OAK_LEAVES);
     }
 
     private void saplingBlock(DeferredBlock<Block> blockRegistryObject) {

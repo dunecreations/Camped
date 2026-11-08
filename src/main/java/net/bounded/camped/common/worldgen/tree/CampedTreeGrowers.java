@@ -11,4 +11,8 @@ public class CampedTreeGrowers {
             Optional.empty(), Optional.of(CPConfiguredFeatures.ASPEN_KEY), Optional.empty());
     public static final TreeGrower RED_OAK = new TreeGrower(Camped.MOD_ID + ":red_oak",
             Optional.empty(), Optional.of(CPConfiguredFeatures.RED_OAK_KEY), Optional.empty());
+    public static final TreeGrower AUTUMN_OAK = new TreeGrower(Camped.MOD_ID + ":autumn_oak",
+            Optional.empty(), Optional.of(CPConfiguredFeatures.AUTUMN_OAK_KEY), Optional.empty());
+    public static final TreeGrower CLASSIC_AUTUMN_BIRCH = new TreeGrower(Camped.MOD_ID + ":autumn_oak",
+            Optional.empty(), Optional.of(CPConfiguredFeatures.CLASSIC_AUTUMN_BIRCH_KEY), Optional.empty());
 }

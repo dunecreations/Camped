@@ -32,6 +32,7 @@ public class CampedPlantBlocks {
                     .noOcclusion()
                     .ignitedByLava()
                     .pushReaction(PushReaction.DESTROY)
+                    .noCollission()
             ));
     public static final DeferredBlock<FlowerBlock> TULSI = registerPlantBlock(
             "tulsi",
@@ -45,6 +46,7 @@ public class CampedPlantBlocks {
                             .sound(SoundType.GRASS)
                             .ignitedByLava()
                             .pushReaction(PushReaction.DESTROY)
+                            .noCollission()
             ));
 
     private static <T extends Block> DeferredBlock<T> registerPlantBlock(String name, Supplier<T> block) {

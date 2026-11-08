@@ -23,7 +23,6 @@ import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
 import net.neoforged.neoforge.event.server.ServerStartingEvent;
 import terrablender.api.Regions;
 
-// The value here should match an entry in the META-INF/neoforge.mods.toml file
 @Mod(Camped.MOD_ID)
 public class Camped {
     // Define mod id in a common place for everything to reference
@@ -46,6 +45,8 @@ public class Camped {
         CampedFishingBait.register(modEventBus);
         CampedBaitCrate.register(modEventBus);
         CampedFood.register(modEventBus);
+        CampedFoodLike.register(modEventBus);
+        CampedDrinks.register(modEventBus);
         CampedBurnableItem.register(modEventBus);
         CampedNaturalBlocks.regsiter(modEventBus);
         CampedBlocks.register(modEventBus);

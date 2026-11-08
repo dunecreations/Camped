@@ -4,6 +4,7 @@
   "features": [
     "minecraft:flower_plains",
     "camped:trees_aspen_forest",
+    "camped:fallen_aspen_tree",
     "minecraft:flower_forest_flowers",
     "minecraft:forest_flowers"
   ],

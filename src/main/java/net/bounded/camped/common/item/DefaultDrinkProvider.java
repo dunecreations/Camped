@@ -6,8 +6,8 @@ import net.minecraft.world.item.ItemStack;
 
 import java.util.logging.Level;
 
-public class WoodenMugOfBeerItem extends CampedDrinkableItem {
-    public WoodenMugOfBeerItem(Properties properties) {
+public class DefaultDrinkProvider extends CampedDrinkableItem {
+    public DefaultDrinkProvider(Properties properties) {
         super(properties, false, false);
     }
 

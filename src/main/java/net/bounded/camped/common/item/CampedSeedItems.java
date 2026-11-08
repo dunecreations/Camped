@@ -13,8 +13,7 @@ public class CampedSeedItems {
 
     public static final DeferredItem<Item> SPRING_ONIONS_SEEDS = SEED.registerItem(
             "spring_onions_seeds",
-            (properties) -> new BlockItem(
-                    CampedPlantBlocks.SPRING_ONIONS.get(), properties));
+            (properties) -> new BlockItem(CampedPlantBlocks.SPRING_ONIONS.get(), properties));
 
 
     public static void register(IEventBus eventBus) {

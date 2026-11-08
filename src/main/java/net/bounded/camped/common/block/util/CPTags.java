@@ -13,6 +13,8 @@ public class CPTags {
         public static final TagKey<Block> FLOAT_MISC = createTag("float_misc");
         public static final TagKey<Block> BAIT_CRATE = createTag("bait_crate");
 
+        public static final TagKey<Block> AUTUMN_LEAVES = createTag("autumn_leaves");
+
 
         private static TagKey<Block> createTag(String name) {
             return BlockTags.create(ResourceLocation.fromNamespaceAndPath(Camped.MOD_ID, name));

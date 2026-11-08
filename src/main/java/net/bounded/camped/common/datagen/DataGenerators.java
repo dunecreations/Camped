@@ -1,6 +1,7 @@
 package net.bounded.camped.common.datagen;
 
 import net.bounded.camped.Camped;
+import net.bounded.camped.common.datagen.lang.CPLanguageProviderEnglish;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.DataGenerator;
 import net.minecraft.data.PackOutput;
@@ -30,6 +31,8 @@ public class DataGenerators {
         BlockTagsProvider blockTagsProvider = new CPBlockTagProvider(packOutput, lookupProvider, existingFileHelper);
         generator.addProvider(event.includeServer(), blockTagsProvider);
         generator.addProvider(event.includeServer(), new CPItemTagProvider(packOutput, lookupProvider, blockTagsProvider.contentsGetter(), existingFileHelper));
+
+        generator.addProvider(event.includeServer(), new CPLanguageProviderEnglish(packOutput, "en_us"));
 
         generator.addProvider(event.includeServer(), new CPDataMapProvider(packOutput, lookupProvider));
 

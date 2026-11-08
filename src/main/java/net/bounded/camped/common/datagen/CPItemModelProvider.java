@@ -3,6 +3,7 @@ package net.bounded.camped.common.datagen;
 import net.bounded.camped.Camped;
 import net.bounded.camped.common.block.CampedBlocks;
 import net.bounded.camped.common.block.plant.CampedSaplingBlocks;
+import net.bounded.camped.common.item.CampedFood;
 import net.minecraft.data.PackOutput;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.block.Block;
@@ -22,6 +23,13 @@ public class CPItemModelProvider extends ItemModelProvider {
         fenceItem(CampedBlocks.ASPEN_FENCE, CampedBlocks.ASPEN_PLANKS);
 
         saplingItem(CampedSaplingBlocks.ASPEN_SAPLING);
+        saplingItem(CampedSaplingBlocks.RED_OAK_SAPLING);
+        saplingItem(CampedSaplingBlocks.AUTUMN_OAK_SAPLING);
+
+        basicItem(CampedFood.BEAR.get());
+        basicItem(CampedFood.FOX.get());
+        basicItem(CampedFood.COOKED_BEAR.get());
+        basicItem(CampedFood.COOKED_FOX.get());
     }
 
     private ItemModelBuilder saplingItem(DeferredBlock<Block> item) {

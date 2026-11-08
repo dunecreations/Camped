@@ -13,6 +13,10 @@ public class CampedFoodProperties {
             .nutrition(7)
             .saturationModifier(0.56f).build();
 
+    public static final FoodProperties FRUIT = new FoodProperties.Builder()
+            .nutrition(2)
+            .saturationModifier(0.65f).build();
+
     public static final FoodProperties SWEET = new FoodProperties.Builder()
             .fast()
             .nutrition(1)

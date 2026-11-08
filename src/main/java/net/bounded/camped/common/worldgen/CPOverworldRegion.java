@@ -23,10 +23,22 @@ public class CPOverworldRegion extends Region {
     @Override
     public void addBiomes(Registry<Biome> registry, Consumer<Pair<Climate.ParameterPoint, ResourceKey<Biome>>> mapper) {
         ResourceKey<Biome> ASPEN_FOREST = ResourceKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath("camped", "aspen_forest"));
+        ResourceKey<Biome> RED_OAK_FOREST = ResourceKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath("camped", "red_oak_forest"));
+        ResourceKey<Biome> AUTUMN_OAK_FOREST = ResourceKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath("camped", "autumn_oak_forest"));
 
         VanillaParameterOverlayBuilder builder = new VanillaParameterOverlayBuilder();
 
         // Target inland parameters so it won't spawn in oceans
+
+//        new ParameterPointListBuilder()
+//                .temperature(Temperature.span(Temperature.NEUTRAL, Temperature.NEUTRAL))
+//                .humidity(Humidity.span(Humidity.NEUTRAL, Humidity.NEUTRAL))
+//                .continentalness(Continentalness.NEAR_INLAND)
+//                .erosion(Erosion.EROSION_4, Erosion.EROSION_4)
+//                .depth(Depth.SURFACE)
+//                .weirdness(Weirdness.MID_SLICE_NORMAL_DESCENDING, Weirdness.MID_SLICE_NORMAL_DESCENDING)
+//                .build().forEach(point -> builder.add(point, ASPEN_FOREST));
+
         new ParameterPointListBuilder()
                 .temperature(Temperature.span(Temperature.NEUTRAL, Temperature.NEUTRAL))
                 .humidity(Humidity.span(Humidity.NEUTRAL, Humidity.NEUTRAL))
@@ -34,7 +46,25 @@ public class CPOverworldRegion extends Region {
                 .erosion(Erosion.EROSION_4, Erosion.EROSION_4)
                 .depth(Depth.SURFACE)
                 .weirdness(Weirdness.MID_SLICE_NORMAL_DESCENDING, Weirdness.MID_SLICE_NORMAL_DESCENDING)
-                .build().forEach(point -> builder.add(point, ASPEN_FOREST));
+                .build().forEach(point -> builder.add(point, RED_OAK_FOREST));
+
+        new ParameterPointListBuilder()
+                .temperature(Temperature.span(Temperature.WARM, Temperature.WARM))
+                .humidity(Humidity.span(Humidity.NEUTRAL, Humidity.NEUTRAL))
+                .continentalness(Continentalness.MID_INLAND)
+                .erosion(Erosion.EROSION_4, Erosion.EROSION_4)
+                .depth(Depth.SURFACE)
+                .weirdness(Weirdness.MID_SLICE_NORMAL_DESCENDING, Weirdness.MID_SLICE_NORMAL_DESCENDING)
+                .build().forEach(point -> builder.add(point, AUTUMN_OAK_FOREST));
+
+//        new ParameterPointListBuilder()
+//                .temperature(Temperature.span(Temperature.NEUTRAL, Temperature.NEUTRAL))
+//                .humidity(Humidity.span(Humidity.NEUTRAL, Humidity.NEUTRAL))
+//                .continentalness(Continentalness.NEAR_INLAND)
+//                .erosion(Erosion.EROSION_4, Erosion.EROSION_4)
+//                .depth(Depth.SURFACE)
+//                .weirdness(Weirdness.MID_SLICE_NORMAL_DESCENDING, Weirdness.MID_SLICE_NORMAL_DESCENDING)
+//                .build().forEach(point -> builder.add(point, ASPEN_FOREST));
 
         // Add points to the mapper
         builder.build().forEach(mapper);

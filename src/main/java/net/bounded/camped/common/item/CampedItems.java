@@ -9,14 +9,18 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 public class CampedItems {
     public static final DeferredRegister.Items CAMPITEMS = DeferredRegister.createItems(Camped.MOD_ID);
 
-    public static final DeferredItem<Item> FISHING_NET = CAMPITEMS.register("fishing_net",
+    public static final DeferredItem<Item> FISHING_NET = CAMPITEMS.register(
+            "fishing_net",
             () -> new Item(new Item.Properties()));
-    public static final DeferredItem<Item> TWIG = CAMPITEMS.register("twig",
+    public static final DeferredItem<Item> TWIG = CAMPITEMS.register(
+            "twig",
             () -> new Item(new Item.Properties()));
-    public static final DeferredItem<Item> ROPE = CAMPITEMS.register("rope",
+    public static final DeferredItem<Item> ROPE = CAMPITEMS.register(
+            "rope",
             () -> new Item(new Item.Properties()));
 
-    public static final DeferredItem<Item> WOODEN_BEER_MUG = CAMPITEMS.register("wooden_beer_mug",
+    public static final DeferredItem<Item> WOODEN_BEER_MUG = CAMPITEMS.register(
+            "wooden_beer_mug",
             () -> new Item(new Item.Properties()));
 
 

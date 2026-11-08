@@ -6,20 +6,40 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.data.worldgen.BootstrapContext;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.util.random.SimpleWeightedRandomList;
 import net.minecraft.util.valueproviders.ConstantInt;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.levelgen.feature.ConfiguredFeature;
 import net.minecraft.world.level.levelgen.feature.Feature;
 import net.minecraft.world.level.levelgen.feature.configurations.FeatureConfiguration;
 import net.minecraft.world.level.levelgen.feature.configurations.TreeConfiguration;
 import net.minecraft.world.level.levelgen.feature.featuresize.TwoLayersFeatureSize;
+import net.minecraft.world.level.levelgen.feature.foliageplacers.MegaPineFoliagePlacer;
 import net.minecraft.world.level.levelgen.feature.foliageplacers.PineFoliagePlacer;
 import net.minecraft.world.level.levelgen.feature.stateproviders.BlockStateProvider;
+import net.minecraft.world.level.levelgen.feature.stateproviders.WeightedStateProvider;
+import net.minecraft.world.level.levelgen.feature.trunkplacers.ForkingTrunkPlacer;
 import net.minecraft.world.level.levelgen.feature.trunkplacers.StraightTrunkPlacer;
+
 
 public class CPConfiguredFeatures {
     public static final ResourceKey<ConfiguredFeature<?, ?>> ASPEN_KEY = registerKey("aspen");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> RED_OAK_KEY = registerKey("red_oak");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> AUTUMN_OAK_KEY = registerKey("autumn_oak");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> CLASSIC_AUTUMN_BIRCH_KEY = registerKey("classic_autumn_birch");
 
     public static void bootstrap(BootstrapContext<ConfiguredFeature<?, ?>> context) {
+
+        SimpleWeightedRandomList.Builder<BlockState> autumnOakLeavesList = SimpleWeightedRandomList.builder();
+        autumnOakLeavesList.add(CampedNaturalBlocks.ORANGE_OAK_LEAVES.get().defaultBlockState(), 1);
+        autumnOakLeavesList.add(CampedNaturalBlocks.YELLOW_OAK_LEAVES.get().defaultBlockState(), 1);
+
+        SimpleWeightedRandomList.Builder<BlockState> autumnBirchLeavesList = SimpleWeightedRandomList.builder();
+        autumnBirchLeavesList.add(CampedNaturalBlocks.ORANGE_BIRCH_LEAVES.get().defaultBlockState(), 1);
+        autumnBirchLeavesList.add(CampedNaturalBlocks.YELLOW_BIRCH_LEAVES.get().defaultBlockState(), 1);
+
+
         register(context, ASPEN_KEY, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
                 BlockStateProvider.simple(CampedNaturalBlocks.ASPEN_LOG.get()),
                 new StraightTrunkPlacer(8, 3, 2),
@@ -27,7 +47,44 @@ public class CPConfiguredFeatures {
                 BlockStateProvider.simple(CampedNaturalBlocks.ASPEN_LEAVES.get()),
                 new PineFoliagePlacer(ConstantInt.of(2), ConstantInt.of(0), ConstantInt.of(3)),
 
-                new TwoLayersFeatureSize(1, 0, 1)).ignoreVines().build());
+                new TwoLayersFeatureSize(1, 0, 1)).ignoreVines().build()
+        );
+        register(context, RED_OAK_KEY, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
+                BlockStateProvider.simple(Blocks.OAK_LOG),
+                new StraightTrunkPlacer(4, 2, 0),
+
+                BlockStateProvider.simple(CampedNaturalBlocks.RED_OAK_LEAVES.get()),
+                new PineFoliagePlacer(ConstantInt.of(2), ConstantInt.of(0), ConstantInt.of(3)),
+
+                new TwoLayersFeatureSize(1, 0, 1)).ignoreVines().build()
+        );
+        register(context, AUTUMN_OAK_KEY, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
+                BlockStateProvider.simple(Blocks.OAK_LOG),
+                new ForkingTrunkPlacer(12, 2, 0),
+
+                new WeightedStateProvider(autumnOakLeavesList.build()),
+                new MegaPineFoliagePlacer(ConstantInt.of(2), ConstantInt.of(0), ConstantInt.of(3)),
+
+                new TwoLayersFeatureSize(1, 0, 1)).ignoreVines().build()
+        );
+        register(context, AUTUMN_OAK_KEY, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
+                BlockStateProvider.simple(Blocks.OAK_LOG),
+                new ForkingTrunkPlacer(12, 2, 0),
+
+                new WeightedStateProvider(autumnOakLeavesList.build()),
+                new MegaPineFoliagePlacer(ConstantInt.of(2), ConstantInt.of(0), ConstantInt.of(3)),
+
+                new TwoLayersFeatureSize(1, 0, 1)).ignoreVines().build()
+        );
+        register(context, CLASSIC_AUTUMN_BIRCH_KEY, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
+                BlockStateProvider.simple(Blocks.OAK_LOG),
+                new StraightTrunkPlacer(4, 2, 0),
+
+                new WeightedStateProvider(autumnBirchLeavesList.build()),
+                new PineFoliagePlacer(ConstantInt.of(2), ConstantInt.of(0), ConstantInt.of(3)),
+
+                new TwoLayersFeatureSize(1, 0, 1)).ignoreVines().build()
+        );
     }
 
     public static ResourceKey<ConfiguredFeature<?, ?>> registerKey(String name) {
