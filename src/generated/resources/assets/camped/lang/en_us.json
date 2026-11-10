@@ -1,4 +1,8 @@
 {
+  "biome.camped.aspen_forest": "Aspen Forest",
+  "biome.camped.autumn_oak": "Autumn Oak Forest",
+  "biome.camped.classic_autumn_birch_forest": "Autumn Oak Forest",
+  "biome.camped.red_oak": "Red Oak Forest",
   "block.camped.aspen_log": "Aspen Log",
   "block.camped.aspen_sapling": "Aspen Sapling",
   "block.camped.aspen_wood": "Aspen Wood",

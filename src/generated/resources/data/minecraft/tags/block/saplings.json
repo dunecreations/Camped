@@ -2,6 +2,8 @@
   "values": [
     "camped:aspen_sapling",
     "camped:red_oak_sapling",
-    "camped:autumn_oak_sapling"
+    "camped:autumn_oak_sapling",
+    "camped:classic_autumn_birch_sapling",
+    "camped:golden_birch_sapling"
   ]
 }

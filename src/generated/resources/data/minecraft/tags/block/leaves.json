@@ -1,6 +1,11 @@
 {
   "values": [
+    "camped:aspen_leaves",
     "camped:red_oak_leaves",
-    "#camped:autumn_leaves"
+    "#camped:autumn_leaves",
+    "camped:yellow_oak_leaves",
+    "camped:yellow_birch_leaves",
+    "camped:golden_birch_leaves",
+    "camped:dark_golden_birch_leaves"
   ]
 }

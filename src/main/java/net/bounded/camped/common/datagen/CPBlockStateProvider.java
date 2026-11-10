@@ -45,10 +45,16 @@ public class CPBlockStateProvider extends BlockStateProvider {
         leavesBlock(CampedNaturalBlocks.RED_OAK_LEAVES);
         leavesBlock(CampedNaturalBlocks.ORANGE_OAK_LEAVES);
         leavesBlock(CampedNaturalBlocks.YELLOW_OAK_LEAVES);
+        leavesBlock(CampedNaturalBlocks.ORANGE_BIRCH_LEAVES);
+        leavesBlock(CampedNaturalBlocks.YELLOW_BIRCH_LEAVES);
+        leavesBlock(CampedNaturalBlocks.GOLDEN_BIRCH_LEAVES);
+        leavesBlock(CampedNaturalBlocks.DARK_GOLDEN_BIRCH_LEAVES);
 
         saplingBlock(CampedSaplingBlocks.ASPEN_SAPLING);
         saplingBlock(CampedSaplingBlocks.RED_OAK_SAPLING);
         saplingBlock(CampedSaplingBlocks.AUTUMN_OAK_SAPLING);
+        saplingBlock(CampedSaplingBlocks.CLASSIC_AUTUMN_BIRCH_SAPLING);
+        saplingBlock(CampedSaplingBlocks.GOLDEN_BIRCH_SAPLING);
 
         blockItem(CampedBlocks.ASPEN_STAIRS);
         blockItem(CampedBlocks.ASPEN_SLAB);
@@ -66,6 +72,10 @@ public class CPBlockStateProvider extends BlockStateProvider {
         blockItem(CampedNaturalBlocks.RED_OAK_LEAVES);
         blockItem(CampedNaturalBlocks.ORANGE_OAK_LEAVES);
         blockItem(CampedNaturalBlocks.YELLOW_OAK_LEAVES);
+        blockItem(CampedNaturalBlocks.ORANGE_BIRCH_LEAVES);
+        blockItem(CampedNaturalBlocks.YELLOW_BIRCH_LEAVES);
+        blockItem(CampedNaturalBlocks.GOLDEN_BIRCH_LEAVES);
+        blockItem(CampedNaturalBlocks.DARK_GOLDEN_BIRCH_LEAVES);
     }
 
     private void saplingBlock(DeferredBlock<Block> blockRegistryObject) {
