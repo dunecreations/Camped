@@ -28,6 +28,8 @@ public class CPConfiguredFeatures {
     public static final ResourceKey<ConfiguredFeature<?, ?>> RED_OAK_KEY = registerKey("red_oak");
     public static final ResourceKey<ConfiguredFeature<?, ?>> AUTUMN_OAK_KEY = registerKey("autumn_oak");
     public static final ResourceKey<ConfiguredFeature<?, ?>> CLASSIC_AUTUMN_BIRCH_KEY = registerKey("classic_autumn_birch");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> GOLDEN_BIRCH_KEY = registerKey("golden_birch");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> DARK_GOLDEN_BIRCH_KEY = registerKey("dark_golden_birch");
 
     public static void bootstrap(BootstrapContext<ConfiguredFeature<?, ?>> context) {
 
@@ -67,20 +69,29 @@ public class CPConfiguredFeatures {
 
                 new TwoLayersFeatureSize(1, 0, 1)).ignoreVines().build()
         );
-        register(context, AUTUMN_OAK_KEY, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
-                BlockStateProvider.simple(Blocks.OAK_LOG),
-                new ForkingTrunkPlacer(12, 2, 0),
-
-                new WeightedStateProvider(autumnOakLeavesList.build()),
-                new MegaPineFoliagePlacer(ConstantInt.of(2), ConstantInt.of(0), ConstantInt.of(3)),
-
-                new TwoLayersFeatureSize(1, 0, 1)).ignoreVines().build()
-        );
         register(context, CLASSIC_AUTUMN_BIRCH_KEY, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
-                BlockStateProvider.simple(Blocks.OAK_LOG),
+                BlockStateProvider.simple(Blocks.BIRCH_LOG),
                 new StraightTrunkPlacer(4, 2, 0),
 
                 new WeightedStateProvider(autumnBirchLeavesList.build()),
+                new PineFoliagePlacer(ConstantInt.of(2), ConstantInt.of(0), ConstantInt.of(3)),
+
+                new TwoLayersFeatureSize(1, 0, 1)).ignoreVines().build()
+        );
+        register(context, GOLDEN_BIRCH_KEY, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
+                BlockStateProvider.simple(Blocks.BIRCH_LOG),
+                new StraightTrunkPlacer(4, 2, 0),
+
+                BlockStateProvider.simple(CampedNaturalBlocks.GOLDEN_BIRCH_LEAVES.get()),
+                new PineFoliagePlacer(ConstantInt.of(2), ConstantInt.of(0), ConstantInt.of(3)),
+
+                new TwoLayersFeatureSize(1, 0, 1)).ignoreVines().build()
+        );
+        register(context, DARK_GOLDEN_BIRCH_KEY, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
+                BlockStateProvider.simple(Blocks.BIRCH_LOG),
+                new StraightTrunkPlacer(4, 2, 0),
+
+                BlockStateProvider.simple(CampedNaturalBlocks.DARK_GOLDEN_BIRCH_LEAVES.get()),
                 new PineFoliagePlacer(ConstantInt.of(2), ConstantInt.of(0), ConstantInt.of(3)),
 
                 new TwoLayersFeatureSize(1, 0, 1)).ignoreVines().build()

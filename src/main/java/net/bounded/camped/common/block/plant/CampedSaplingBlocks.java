@@ -1,6 +1,7 @@
 package net.bounded.camped.common.block.plant;
 
 import net.bounded.camped.Camped;
+import net.bounded.camped.common.api.block.DualGrowerSaplingBlock;
 import net.bounded.camped.common.item.CampedItems;
 import net.bounded.camped.common.worldgen.tree.CampedTreeGrowers;
 import net.minecraft.world.item.BlockItem;
@@ -26,6 +27,8 @@ public class CampedSaplingBlocks {
             () -> new SaplingBlock(CampedTreeGrowers.AUTUMN_OAK, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SAPLING)));
     public static final DeferredBlock<Block> CLASSIC_AUTUMN_BIRCH_SAPLING = registerBlock("classic_autumn_birch_sapling",
             () -> new SaplingBlock(CampedTreeGrowers.CLASSIC_AUTUMN_BIRCH, BlockBehaviour.Properties.ofFullCopy(Blocks.BIRCH_SAPLING)));
+    public static final DeferredBlock<Block> GOLDEN_BIRCH_SAPLING = registerBlock("golden_birch_sapling",
+            () -> new DualGrowerSaplingBlock(CampedTreeGrowers.GOLDEN_BIRCH, CampedTreeGrowers.DARK_GOLDEN_BIRCH, BlockBehaviour.Properties.ofFullCopy(Blocks.BIRCH_SAPLING)));
 
 
     private static <T extends Block> DeferredBlock<T> registerBlock(String name, Supplier<T> block) {
