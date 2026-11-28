@@ -80,21 +80,21 @@ public class CPConfiguredFeatures {
         );
         register(context, GOLDEN_BIRCH_KEY, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
                 BlockStateProvider.simple(Blocks.BIRCH_LOG),
-                new StraightTrunkPlacer(4, 2, 0),
+                new StraightTrunkPlacer(6, 2, 0),
 
                 BlockStateProvider.simple(CampedNaturalBlocks.GOLDEN_BIRCH_LEAVES.get()),
                 new PineFoliagePlacer(ConstantInt.of(2), ConstantInt.of(0), ConstantInt.of(3)),
 
-                new TwoLayersFeatureSize(1, 0, 1)).ignoreVines().build()
+                new TwoLayersFeatureSize(1, 2, 1)).ignoreVines().build()
         );
         register(context, DARK_GOLDEN_BIRCH_KEY, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
                 BlockStateProvider.simple(Blocks.BIRCH_LOG),
-                new StraightTrunkPlacer(4, 2, 0),
+                new StraightTrunkPlacer(6, 2, 0),
 
                 BlockStateProvider.simple(CampedNaturalBlocks.DARK_GOLDEN_BIRCH_LEAVES.get()),
                 new PineFoliagePlacer(ConstantInt.of(2), ConstantInt.of(0), ConstantInt.of(3)),
 
-                new TwoLayersFeatureSize(1, 0, 1)).ignoreVines().build()
+                new TwoLayersFeatureSize(1, 2, 1)).ignoreVines().build()
         );
     }
 

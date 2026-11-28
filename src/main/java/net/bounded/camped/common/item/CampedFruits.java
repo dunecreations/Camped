@@ -8,13 +8,16 @@ import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
 public class CampedFruits {
-    public static final DeferredRegister.Items FRUITITEM = DeferredRegister.createItems(Camped.MOD_ID);
+    public static final DeferredRegister.Items FRUITVEGGIEITEM = DeferredRegister.createItems(Camped.MOD_ID);
 
-    public static final DeferredItem<Item> ORANGE = FRUITITEM.register("orange",
+    public static final DeferredItem<Item> ORANGE = FRUITVEGGIEITEM.register("orange",
             () -> new Item(fruitItem(CampedFoodProperties.FRUIT)));
-    public static final DeferredItem<Item> TOMATO = FRUITITEM.register("tomato",
+    public static final DeferredItem<Item> TOMATO = FRUITVEGGIEITEM.register("tomato",
             () -> new Item(fruitItem(CampedFoodProperties.FRUIT)));
-    public static final DeferredItem<Item> CUCUMBER = FRUITITEM.register("cucumber",
+    public static final DeferredItem<Item> CUCUMBER = FRUITVEGGIEITEM.register("cucumber",
+            () -> new Item(fruitItem(CampedFoodProperties.FRUIT)));
+    public static final DeferredItem<Item> PLUM = FRUITVEGGIEITEM.register(
+            "plum",
             () -> new Item(fruitItem(CampedFoodProperties.FRUIT)));
 
     private static final Item.Properties fruitItem(FoodProperties foodProperties) {
