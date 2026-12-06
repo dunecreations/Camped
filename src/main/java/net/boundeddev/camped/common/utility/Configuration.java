@@ -1,4 +1,4 @@
-package net.boundeddev.camped.common;
+package net.boundeddev.camped.common.utility;
 
 import com.google.common.collect.ImmutableList;
 import net.neoforged.neoforge.common.ModConfigSpec;

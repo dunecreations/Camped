@@ -1,4 +1,4 @@
-package net.boundeddev.camped.common.worldgen;
+package net.boundeddev.camped.common.utility;
 
 import com.mojang.serialization.Codec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;

@@ -31,7 +31,6 @@ public class CPBlockTagProvider extends BlockTagsProvider {
                 .add(CampedNaturalBlocks.RED_OAK_LEAVES.get())
                 .addTag(CPTags.Blocks.AUTUMN_LEAVES)
                 .add(CampedNaturalBlocks.YELLOW_OAK_LEAVES.get())
-                .add(CampedNaturalBlocks.YELLOW_BIRCH_LEAVES.get())
                 .add(CampedNaturalBlocks.GOLDEN_BIRCH_LEAVES.get())
                 .add(CampedNaturalBlocks.DARK_GOLDEN_BIRCH_LEAVES.get());
 
@@ -39,7 +38,6 @@ public class CPBlockTagProvider extends BlockTagsProvider {
                 .add(CampedSaplingBlocks.ASPEN_SAPLING.get())
                 .add(CampedSaplingBlocks.RED_OAK_SAPLING.get())
                 .add(CampedSaplingBlocks.AUTUMN_OAK_SAPLING.get())
-                .add(CampedSaplingBlocks.CLASSIC_AUTUMN_BIRCH_SAPLING.get())
                 .add(CampedSaplingBlocks.GOLDEN_BIRCH_SAPLING.get());
 
         tag(BlockTags.LOGS_THAT_BURN)

@@ -1,7 +1,9 @@
-package net.bounded.camped.common.worldgen;
+package net.boundeddev.camped.common.worldgen;
 
-import net.bounded.camped.Camped;
-import net.bounded.camped.common.block.CampedNaturalBlocks;
+import net.boundeddev.camped.Camped;
+import net.boundeddev.camped.common.block.CampedNaturalBlocks;
+import net.boundeddev.camped.common.init.CampedFeatures;
+import net.boundeddev.camped.common.utility.NbtTreeConfig;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.worldgen.BootstrapContext;
 import net.minecraft.resources.ResourceKey;
@@ -13,6 +15,7 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.levelgen.feature.ConfiguredFeature;
 import net.minecraft.world.level.levelgen.feature.Feature;
 import net.minecraft.world.level.levelgen.feature.configurations.FeatureConfiguration;
+import net.minecraft.world.level.levelgen.feature.configurations.NoneFeatureConfiguration;
 import net.minecraft.world.level.levelgen.feature.configurations.TreeConfiguration;
 import net.minecraft.world.level.levelgen.feature.featuresize.TwoLayersFeatureSize;
 import net.minecraft.world.level.levelgen.feature.foliageplacers.MegaPineFoliagePlacer;
@@ -21,6 +24,8 @@ import net.minecraft.world.level.levelgen.feature.stateproviders.BlockStateProvi
 import net.minecraft.world.level.levelgen.feature.stateproviders.WeightedStateProvider;
 import net.minecraft.world.level.levelgen.feature.trunkplacers.ForkingTrunkPlacer;
 import net.minecraft.world.level.levelgen.feature.trunkplacers.StraightTrunkPlacer;
+
+import java.util.List;
 
 
 public class CPConfiguredFeatures {
@@ -31,16 +36,25 @@ public class CPConfiguredFeatures {
     public static final ResourceKey<ConfiguredFeature<?, ?>> GOLDEN_BIRCH_KEY = registerKey("golden_birch");
     public static final ResourceKey<ConfiguredFeature<?, ?>> DARK_GOLDEN_BIRCH_KEY = registerKey("dark_golden_birch");
 
+    public static final ResourceKey<ConfiguredFeature<?, ?>> CUSTOM_TREE_KEY =
+            ResourceKey.create(Registries.CONFIGURED_FEATURE,
+                    ResourceLocation.fromNamespaceAndPath(Camped.MOD_ID, "custom_tree"));
+
+
     public static void bootstrap(BootstrapContext<ConfiguredFeature<?, ?>> context) {
 
         SimpleWeightedRandomList.Builder<BlockState> autumnOakLeavesList = SimpleWeightedRandomList.builder();
         autumnOakLeavesList.add(CampedNaturalBlocks.ORANGE_OAK_LEAVES.get().defaultBlockState(), 1);
         autumnOakLeavesList.add(CampedNaturalBlocks.YELLOW_OAK_LEAVES.get().defaultBlockState(), 1);
 
-        SimpleWeightedRandomList.Builder<BlockState> autumnBirchLeavesList = SimpleWeightedRandomList.builder();
-        autumnBirchLeavesList.add(CampedNaturalBlocks.ORANGE_BIRCH_LEAVES.get().defaultBlockState(), 1);
-        autumnBirchLeavesList.add(CampedNaturalBlocks.YELLOW_BIRCH_LEAVES.get().defaultBlockState(), 1);
 
+        context.register(GOLDEN_BIRCH_KEY, new ConfiguredFeature<>(
+                CampedFeatures.NBT_TREE.get(),
+                new NbtTreeConfig(List.of(
+                        ResourceLocation.fromNamespaceAndPath(Camped.MOD_ID, "birch_type/golden_birch"),
+                        ResourceLocation.fromNamespaceAndPath(Camped.MOD_ID, "birch_type/dark_golden_birch")
+                ))
+        ));
 
         register(context, ASPEN_KEY, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
                 BlockStateProvider.simple(CampedNaturalBlocks.ASPEN_LOG.get()),
@@ -69,15 +83,9 @@ public class CPConfiguredFeatures {
 
                 new TwoLayersFeatureSize(1, 0, 1)).ignoreVines().build()
         );
-        register(context, CLASSIC_AUTUMN_BIRCH_KEY, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
-                BlockStateProvider.simple(Blocks.BIRCH_LOG),
-                new StraightTrunkPlacer(4, 2, 0),
 
-                new WeightedStateProvider(autumnBirchLeavesList.build()),
-                new PineFoliagePlacer(ConstantInt.of(2), ConstantInt.of(0), ConstantInt.of(3)),
-
-                new TwoLayersFeatureSize(1, 0, 1)).ignoreVines().build()
-        );
+//      Old Golden Birch
+/**
         register(context, GOLDEN_BIRCH_KEY, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
                 BlockStateProvider.simple(Blocks.BIRCH_LOG),
                 new StraightTrunkPlacer(6, 2, 0),
@@ -87,6 +95,10 @@ public class CPConfiguredFeatures {
 
                 new TwoLayersFeatureSize(1, 2, 1)).ignoreVines().build()
         );
+**/
+
+//      Old Dark Golden Birch
+/**
         register(context, DARK_GOLDEN_BIRCH_KEY, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
                 BlockStateProvider.simple(Blocks.BIRCH_LOG),
                 new StraightTrunkPlacer(6, 2, 0),
@@ -96,6 +108,7 @@ public class CPConfiguredFeatures {
 
                 new TwoLayersFeatureSize(1, 2, 1)).ignoreVines().build()
         );
+**/
     }
 
     public static ResourceKey<ConfiguredFeature<?, ?>> registerKey(String name) {

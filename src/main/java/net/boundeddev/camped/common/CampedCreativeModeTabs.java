@@ -1,8 +1,9 @@
-package net.boundeddev.camped.common.item;
+package net.boundeddev.camped.common;
 
 import net.boundeddev.camped.Camped;
 import net.boundeddev.camped.common.block.CampedNaturalBlocks;
 import net.boundeddev.camped.common.block.plant.CampedSaplingBlocks;
+import net.boundeddev.camped.common.item.CampedFood;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.CreativeModeTab;
@@ -34,8 +35,8 @@ public class CampedCreativeModeTabs {
                         output.accept(CampedNaturalBlocks.RED_OAK_LEAVES.get());
                         output.accept(CampedNaturalBlocks.ORANGE_OAK_LEAVES.get());
                         output.accept(CampedNaturalBlocks.YELLOW_OAK_LEAVES.get());
-                        output.accept(CampedNaturalBlocks.ORANGE_BIRCH_LEAVES.get());
-                        output.accept(CampedNaturalBlocks.YELLOW_BIRCH_LEAVES.get());
+                        output.accept(CampedNaturalBlocks.GOLDEN_BIRCH_LEAVES.get());
+                        output.accept(CampedNaturalBlocks.DARK_GOLDEN_BIRCH_LEAVES.get());
 
                         /* Items */
 //                        output.accept(CampedBurnableItem.LANTERN_OIL.get());
@@ -47,6 +48,7 @@ public class CampedCreativeModeTabs {
 //                        output.accept(CampedItems.WOODEN_BEER_MUG.get());
                         output.accept(CampedSaplingBlocks.RED_OAK_SAPLING.get());
                         output.accept(CampedSaplingBlocks.AUTUMN_OAK_SAPLING.get());
+                        output.accept(CampedSaplingBlocks.GOLDEN_BIRCH_SAPLING.get());
                         output.accept(CampedFood.BEAR.get());
                         output.accept(CampedFood.COOKED_BEAR.get());
                         output.accept(CampedFood.FOX.get());

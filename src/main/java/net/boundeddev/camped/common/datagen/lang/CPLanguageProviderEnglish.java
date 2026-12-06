@@ -4,6 +4,7 @@ import net.boundeddev.camped.Camped;
 import net.boundeddev.camped.common.block.CampedNaturalBlocks;
 import net.boundeddev.camped.common.block.plant.CampedSaplingBlocks;
 import net.boundeddev.camped.common.item.CampedFood;
+import net.boundeddev.camped.common.item.CampedFruits;
 import net.minecraft.data.PackOutput;
 import net.neoforged.neoforge.common.data.LanguageProvider;
 
@@ -18,7 +19,6 @@ public class CPLanguageProviderEnglish extends LanguageProvider {
         add("biome.camped.aspen_forest", "Aspen Forest");
         add("biome.camped.red_oak_forest", "Red Oak Forest");
         add("biome.camped.autumn_oak_forest", "Autumn Oak Forest");
-        add("biome.camped.classic_autumn_birch_forest", "Classic Autumn Birch Forest");
         add("biome.camped.golden_birch_forest", "Golden Birch Forest");
 
         add(CampedNaturalBlocks.ASPEN_LOG.get(), "Aspen Log");
@@ -28,20 +28,21 @@ public class CPLanguageProviderEnglish extends LanguageProvider {
         add(CampedNaturalBlocks.RED_OAK_LEAVES.get(), "Red Oak Leaves");
         add(CampedNaturalBlocks.ORANGE_OAK_LEAVES.get(), "Orange Oak Leaves");
         add(CampedNaturalBlocks.YELLOW_OAK_LEAVES.get(), "Yellow Oak Leaves");
-        add(CampedNaturalBlocks.ORANGE_BIRCH_LEAVES.get(), "Orange Birch Leaves");
-        add(CampedNaturalBlocks.YELLOW_BIRCH_LEAVES.get(), "Yellow Birch Leaves");
         add(CampedNaturalBlocks.GOLDEN_BIRCH_LEAVES.get(), "Golden Birch Leaves");
         add(CampedNaturalBlocks.DARK_GOLDEN_BIRCH_LEAVES.get(), "Dark Golden Birch Leaves");
 
         add(CampedSaplingBlocks.ASPEN_SAPLING.get(), "Aspen Sapling");
         add(CampedSaplingBlocks.RED_OAK_SAPLING.get(), "Red Oak Sapling");
         add(CampedSaplingBlocks.AUTUMN_OAK_SAPLING.get(), "Autumn Oak Sapling");
-        add(CampedSaplingBlocks.CLASSIC_AUTUMN_BIRCH_SAPLING.get(), "Classic Autumn Birch Sapling");
         add(CampedSaplingBlocks.GOLDEN_BIRCH_SAPLING.get(), "Golden Birch Sapling");
 
         add(CampedFood.BEAR.get(), "Raw Bear");
         add(CampedFood.COOKED_BEAR.get(), "Cooked Bear");
         add(CampedFood.FOX.get(), "Raw Bear");
         add(CampedFood.COOKED_FOX.get(), "Cooked Fox");
+        add(CampedFruits.ORANGE.get(), "Orange");
+        add(CampedFruits.TOMATO.get(), "Tomato");
+        add(CampedFruits.CUCUMBER.get(), "Cucumber");
+        add(CampedFruits.PLUM.get(), "Plum");
     }
 }

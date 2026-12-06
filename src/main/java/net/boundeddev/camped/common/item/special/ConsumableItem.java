@@ -1,6 +1,6 @@
 package net.boundeddev.camped.common.item.special;
 
-import net.boundeddev.camped.common.Configuration;
+import net.boundeddev.camped.common.utility.Configuration;
 import net.boundeddev.camped.common.utility.TextUtils;
 import net.minecraft.world.item.Item;
 import net.minecraft.ChatFormatting;

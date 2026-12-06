@@ -1,5 +1,6 @@
 package net.boundeddev.camped;
 
+import net.boundeddev.camped.common.CampedCreativeModeTabs;
 import net.boundeddev.camped.common.block.*;
 import net.boundeddev.camped.common.block.plant.CampedPlantBlocks;
 import net.boundeddev.camped.common.block.plant.CampedSaplingBlocks;
@@ -54,6 +55,7 @@ public class Camped {
         CampedFeatures.register(modEventBus);
         CampedPlantBlocks.register(modEventBus);
         CampedSeedItems.register(modEventBus);
+        CampedFruits.register(modEventBus);
 
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);

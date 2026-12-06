@@ -6,6 +6,7 @@ import net.boundeddev.camped.common.block.CampedNaturalBlocks;
 import net.boundeddev.camped.common.block.util.CPTags;
 import net.boundeddev.camped.common.item.CampedBurnableItem;
 import net.boundeddev.camped.common.item.CampedFishingBait;
+import net.boundeddev.camped.common.item.CampedFruits;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.tags.ItemTagsProvider;
@@ -25,6 +26,16 @@ public class CPItemTagProvider extends ItemTagsProvider {
 
     @Override
     protected void addTags(HolderLookup.Provider provider) {
+        tag(CPTags.Items.FRUIT)
+                .add(Items.APPLE)
+                .add(Items.BEETROOT)
+                .add(Items.MELON)
+                .add(Items.PUMPKIN)
+                .add(CampedFruits.ORANGE.get())
+                .add(CampedFruits.TOMATO.get())
+                .add(CampedFruits.CUCUMBER.get())
+                .add(CampedFruits.PLUM.get());
+
         tag(CPTags.Items.FISHING_BAIT)
                 .addTag(CPTags.Items.COMMON_BAIT)
                 .addTag(CPTags.Items.RARE_BAIT);

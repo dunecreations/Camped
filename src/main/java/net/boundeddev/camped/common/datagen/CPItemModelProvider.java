@@ -25,7 +25,6 @@ public class CPItemModelProvider extends ItemModelProvider {
         saplingItem(CampedSaplingBlocks.ASPEN_SAPLING);
         saplingItem(CampedSaplingBlocks.RED_OAK_SAPLING);
         saplingItem(CampedSaplingBlocks.AUTUMN_OAK_SAPLING);
-        saplingItem(CampedSaplingBlocks.CLASSIC_AUTUMN_BIRCH_SAPLING);
         saplingItem(CampedSaplingBlocks.GOLDEN_BIRCH_SAPLING);
 
         basicItem(CampedFood.BEAR.get());

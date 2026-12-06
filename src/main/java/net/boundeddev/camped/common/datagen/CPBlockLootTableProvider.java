@@ -72,7 +72,6 @@ public class CPBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(CampedSaplingBlocks.ASPEN_SAPLING.get());
         dropSelf(CampedSaplingBlocks.RED_OAK_SAPLING.get());
         dropSelf(CampedSaplingBlocks.AUTUMN_OAK_SAPLING.get());
-        dropSelf(CampedSaplingBlocks.CLASSIC_AUTUMN_BIRCH_SAPLING.get());
         dropSelf(CampedSaplingBlocks.GOLDEN_BIRCH_SAPLING.get());
 
         dropSelf((CampedBlocks.ASPEN_PLANKS.get()));
@@ -95,15 +94,10 @@ public class CPBlockLootTableProvider extends BlockLootSubProvider {
         add(CampedNaturalBlocks.YELLOW_OAK_LEAVES.get(), block ->
                 createOakLeavesDrops(block, CampedSaplingBlocks.AUTUMN_OAK_SAPLING.get(), NORMAL_LEAVES_SAPLING_CHANCES));
 
-        add(CampedNaturalBlocks.ORANGE_BIRCH_LEAVES.get(), block ->
-                createLeavesDrops(block, CampedSaplingBlocks.CLASSIC_AUTUMN_BIRCH_SAPLING.get(), NORMAL_LEAVES_SAPLING_CHANCES));
-        add(CampedNaturalBlocks.YELLOW_BIRCH_LEAVES.get(), block ->
-                createLeavesDrops(block, CampedSaplingBlocks.CLASSIC_AUTUMN_BIRCH_SAPLING.get(), NORMAL_LEAVES_SAPLING_CHANCES));
-
         add(CampedNaturalBlocks.GOLDEN_BIRCH_LEAVES.get(), block ->
-                createLeavesDrops(block, CampedSaplingBlocks.CLASSIC_AUTUMN_BIRCH_SAPLING.get(), NORMAL_LEAVES_SAPLING_CHANCES));
+                createLeavesDrops(block, CampedSaplingBlocks.GOLDEN_BIRCH_SAPLING.get(), NORMAL_LEAVES_SAPLING_CHANCES));
         add(CampedNaturalBlocks.DARK_GOLDEN_BIRCH_LEAVES.get(), block ->
-                createLeavesDrops(block, CampedSaplingBlocks.CLASSIC_AUTUMN_BIRCH_SAPLING.get(), NORMAL_LEAVES_SAPLING_CHANCES));
+                createLeavesDrops(block, CampedSaplingBlocks.GOLDEN_BIRCH_SAPLING.get(), NORMAL_LEAVES_SAPLING_CHANCES));
     }
 
     @Override

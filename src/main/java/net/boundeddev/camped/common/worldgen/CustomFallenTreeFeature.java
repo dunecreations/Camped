@@ -2,6 +2,7 @@ package net.boundeddev.camped.common.worldgen;
 
 import com.mojang.serialization.Codec;
 import net.boundeddev.camped.common.block.noted.CPFlammableRotatedPillarBlock;
+import net.boundeddev.camped.common.utility.CustomFallenTreeConfig;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.util.RandomSource;

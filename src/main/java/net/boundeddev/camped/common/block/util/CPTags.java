@@ -30,6 +30,8 @@ public class CPTags {
 
         public static final TagKey<Item> OIL = createTag("oil");
 
+        public static final TagKey<Item> FRUIT = createTag("fruit");
+
 
 
         private static TagKey<Item> createTag(String name) {

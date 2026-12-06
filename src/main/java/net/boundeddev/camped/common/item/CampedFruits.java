@@ -4,6 +4,7 @@ import net.boundeddev.camped.Camped;
 import net.boundeddev.camped.common.item.special.CampedFoodProperties;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.Item;
+import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
@@ -16,12 +17,16 @@ public class CampedFruits {
             () -> new Item(fruitItem(CampedFoodProperties.FRUIT)));
     public static final DeferredItem<Item> CUCUMBER = FRUITVEGGIEITEM.register("cucumber",
             () -> new Item(fruitItem(CampedFoodProperties.FRUIT)));
-    public static final DeferredItem<Item> PLUM = FRUITVEGGIEITEM.register(
-            "plum",
+    public static final DeferredItem<Item> PLUM = FRUITVEGGIEITEM.register("plum",
             () -> new Item(fruitItem(CampedFoodProperties.FRUIT)));
 
-    private static final Item.Properties fruitItem(FoodProperties foodProperties) {
+    private static Item.Properties fruitItem(FoodProperties foodProperties) {
         return new Item.Properties()
                 .food(foodProperties);
+    }
+
+
+    public static void register(IEventBus eventBus) {
+        FRUITVEGGIEITEM.register(eventBus);
     }
 }

@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "camped:block/classic_autumn_birch_sapling"
-  }
-}

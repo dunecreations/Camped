@@ -25,6 +25,7 @@ public class CPOverworldRegion extends Region {
         ResourceKey<Biome> ASPEN_FOREST = ResourceKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath("camped", "aspen_forest"));
         ResourceKey<Biome> RED_OAK_FOREST = ResourceKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath("camped", "red_oak_forest"));
         ResourceKey<Biome> AUTUMN_OAK_FOREST = ResourceKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath("camped", "autumn_oak_forest"));
+        ResourceKey<Biome> GOLDEN_BIRCH_FOREST = ResourceKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath("camped", "golden_birch_forest"));
 
         VanillaParameterOverlayBuilder builder = new VanillaParameterOverlayBuilder();
 
@@ -56,6 +57,22 @@ public class CPOverworldRegion extends Region {
                 .depth(Depth.SURFACE)
                 .weirdness(Weirdness.MID_SLICE_NORMAL_DESCENDING, Weirdness.MID_SLICE_NORMAL_DESCENDING)
                 .build().forEach(point -> builder.add(point, AUTUMN_OAK_FOREST));
+
+        new ParameterPointListBuilder()
+                .temperature(Temperature.NEUTRAL)
+                .humidity(Humidity.WET)
+                .continentalness(Continentalness.span(Continentalness.NEAR_INLAND, Continentalness.FAR_INLAND))
+                .erosion(Erosion.span(Erosion.EROSION_2, Erosion.EROSION_4))
+                .depth(Depth.SURFACE)
+                .weirdness(
+                        Weirdness.MID_SLICE_NORMAL_ASCENDING,
+                        Weirdness.MID_SLICE_NORMAL_DESCENDING,
+                        Weirdness.LOW_SLICE_NORMAL_DESCENDING,
+                        Weirdness.HIGH_SLICE_NORMAL_ASCENDING,
+                        Weirdness.HIGH_SLICE_NORMAL_DESCENDING
+                )
+                .build().forEach(point -> builder.add(point, GOLDEN_BIRCH_FOREST));
+
 
 //        new ParameterPointListBuilder()
 //                .temperature(Temperature.span(Temperature.NEUTRAL, Temperature.NEUTRAL))
