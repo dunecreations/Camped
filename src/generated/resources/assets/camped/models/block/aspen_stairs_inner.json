@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/inner_stairs",
-  "textures": {
-    "bottom": "camped:block/aspen_planks",
-    "side": "camped:block/aspen_planks",
-    "top": "camped:block/aspen_planks"
-  }
-}

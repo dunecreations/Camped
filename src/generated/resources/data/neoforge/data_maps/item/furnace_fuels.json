@@ -1,9 +1,9 @@
 {
   "values": {
-    "camped:lantern_oil": {
+    "recamped:lantern_oil": {
       "burn_time": 600
     },
-    "camped:sunflower_oil": {
+    "recamped:sunflower_oil": {
       "burn_time": 150
     }
   }

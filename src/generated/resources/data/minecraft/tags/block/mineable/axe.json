@@ -1,18 +1,18 @@
 {
   "values": [
-    "camped:wooden_bait_crate",
-    "camped:aspen_log",
-    "camped:aspen_wood",
-    "camped:stripped_aspen_log",
-    "camped:stripped_aspen_wood",
-    "camped:aspen_planks",
-    "camped:aspen_slab",
-    "camped:aspen_stairs",
-    "camped:aspen_fence",
-    "camped:aspen_fence_gate",
-    "camped:aspen_button",
-    "camped:aspen_pressure_plate",
-    "camped:aspen_door",
-    "camped:aspen_trapdoor"
+    "recamped:wooden_bait_crate",
+    "recamped:aspen_log",
+    "recamped:aspen_wood",
+    "recamped:stripped_aspen_log",
+    "recamped:stripped_aspen_wood",
+    "recamped:aspen_planks",
+    "recamped:aspen_slab",
+    "recamped:aspen_stairs",
+    "recamped:aspen_fence",
+    "recamped:aspen_fence_gate",
+    "recamped:aspen_button",
+    "recamped:aspen_pressure_plate",
+    "recamped:aspen_door",
+    "recamped:aspen_trapdoor"
   ]
 }

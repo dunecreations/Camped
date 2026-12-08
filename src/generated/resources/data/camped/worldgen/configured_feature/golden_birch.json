@@ -1,9 +1,0 @@
-{
-  "type": "camped:nbt_tree",
-  "config": {
-    "structures": [
-      "camped:birch_type/golden_birch",
-      "camped:birch_type/dark_golden_birch"
-    ]
-  }
-}

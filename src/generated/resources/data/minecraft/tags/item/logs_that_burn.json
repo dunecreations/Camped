@@ -1,8 +1,8 @@
 {
   "values": [
-    "camped:aspen_log",
-    "camped:aspen_wood",
-    "camped:stripped_aspen_log",
-    "camped:stripped_aspen_wood"
+    "recamped:aspen_log",
+    "recamped:aspen_wood",
+    "recamped:stripped_aspen_log",
+    "recamped:stripped_aspen_wood"
   ]
 }
