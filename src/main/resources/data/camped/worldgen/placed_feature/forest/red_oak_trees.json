@@ -6,7 +6,7 @@
         {
           "chance": 0.2,
           "feature": {
-            "feature": "camped:red_oak",
+            "feature": "recamped:red_oak",
             "placement": []
           }
         }
@@ -44,7 +44,7 @@
       "predicate": {
         "type": "minecraft:would_survive",
         "state": {
-          "Name": "camped:red_oak_sapling",
+          "Name": "recamped:red_oak_sapling",
           "Properties": {
             "stage": "0"
           }

@@ -4,7 +4,7 @@
     "config": {
       "features": [],
       "default": {
-        "feature": "camped:golden_birch",
+        "feature": "recamped:golden_birch",
         "placement": []
       }
     }
@@ -36,7 +36,7 @@
       "predicate": {
         "type": "minecraft:would_survive",
         "state": {
-          "Name": "camped:golden_birch_sapling",
+          "Name": "recamped:golden_birch_sapling",
           "Properties": {
             "stage": "0"
           }

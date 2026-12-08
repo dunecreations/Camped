@@ -30,7 +30,7 @@
         {
           "weight": 1,
           "data": {
-            "Name": "camped:orange_oak_leaves",
+            "Name": "recamped:orange_oak_leaves",
             "Properties": {
               "distance": "7",
               "persistent": "false",
@@ -41,7 +41,7 @@
         {
           "weight": 1,
           "data": {
-            "Name": "camped:yellow_oak_leaves",
+            "Name": "recamped:yellow_oak_leaves",
             "Properties": {
               "distance": "7",
               "persistent": "false",

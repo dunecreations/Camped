@@ -1,5 +1,5 @@
 {
-  "feature": "camped:red_oak",
+  "feature": "recamped:red_oak",
   "placement": [
     {
       "type": "minecraft:count",
@@ -36,7 +36,7 @@
       "predicate": {
         "type": "minecraft:would_survive",
         "state": {
-          "Name": "camped:red_oak_sapling",
+          "Name": "recamped:red_oak_sapling",
           "Properties": {
             "stage": "0"
           }

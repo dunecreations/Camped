@@ -6,34 +6,34 @@
         {
           "chance": 0.2,
           "feature": {
-            "feature": "camped:autumn_oak",
+            "feature": "recamped:autumn_oak",
             "placement": []
           }
         },
         {
           "chance": 0.2,
           "feature": {
-            "feature": "camped:tree/autumn_oak/classic",
+            "feature": "recamped:tree/autumn_oak/classic",
             "placement": []
           }
         },
         {
           "chance": 0.2,
           "feature": {
-            "feature": "camped:tree/autumn_oak/orange",
+            "feature": "recamped:tree/autumn_oak/orange",
             "placement": []
           }
         },
         {
           "chance": 0.2,
           "feature": {
-            "feature": "camped:tree/autumn_oak/yellow",
+            "feature": "recamped:tree/autumn_oak/yellow",
             "placement": []
           }
         }
       ],
       "default": {
-        "feature": "camped:tree/autumn_oak/classic",
+        "feature": "recamped:tree/autumn_oak/classic",
         "placement": []
       }
     }
@@ -65,7 +65,7 @@
       "predicate": {
         "type": "minecraft:would_survive",
         "state": {
-          "Name": "camped:autumn_oak_sapling",
+          "Name": "recamped:autumn_oak_sapling",
           "Properties": {
             "stage": "0"
           }

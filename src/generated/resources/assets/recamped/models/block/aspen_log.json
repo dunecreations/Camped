@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "recamped:block/aspen_log_top",
+    "side": "recamped:block/aspen_log"
+  }
+}

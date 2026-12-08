@@ -1,5 +1,5 @@
 {
-  "feature": "camped:aspen",
+  "feature": "recamped:aspen",
   "placement": [
     {
       "type": "minecraft:count",
@@ -33,7 +33,7 @@
       "predicate": {
         "type": "minecraft:would_survive",
         "state": {
-          "Name": "camped:aspen_sapling"
+          "Name": "recamped:aspen_sapling"
         }
       }
     },

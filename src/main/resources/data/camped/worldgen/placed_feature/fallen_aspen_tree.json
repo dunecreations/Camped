@@ -1,12 +1,12 @@
 {
-  "feature": "camped:fallen_aspen_tree",
+  "feature": "recamped:fallen_aspen_tree",
   "placement": [
     {
       "type": "minecraft:block_predicate_filter",
       "predicate": {
         "type": "minecraft:would_survive",
         "state": {
-          "Name": "camped:aspen_sapling",
+          "Name": "recamped:aspen_sapling",
           "Properties": {
             "stage": "0"
           }

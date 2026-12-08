@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "recamped:block/aspen_planks",
+    "side": "recamped:block/aspen_planks",
+    "top": "recamped:block/aspen_planks"
+  }
+}

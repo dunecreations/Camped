@@ -6,13 +6,13 @@
         {
           "chance": 0.2,
           "feature": {
-            "feature": "camped:fallen_log/aspen",
+            "feature": "recamped:fallen_log/aspen",
             "placement": []
           }
         }
       ],
       "default": {
-        "feature": "camped:fallen_log/aspen",
+        "feature": "recamped:fallen_log/aspen",
         "placement": []
       }
     }
