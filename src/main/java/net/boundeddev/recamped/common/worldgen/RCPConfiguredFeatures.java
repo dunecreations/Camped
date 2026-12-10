@@ -37,7 +37,8 @@ public class RCPConfiguredFeatures {
     public static final ResourceKey<ConfiguredFeature<?, ?>> HUGE_YELLOW_OAK_KEY = registerKey("huge_yellow_oak");
     public static final ResourceKey<ConfiguredFeature<?, ?>> HUGE_ORANGE_OAK_KEY = registerKey("huge_orange_oak");
     public static final ResourceKey<ConfiguredFeature<?, ?>> NEW_HUGE_OAK_KEY = registerKey("new_huge_oak");
-
+    public static final ResourceKey<ConfiguredFeature<?, ?>> LAVENDER_PINE_KEY = registerKey("lavender_pine");
+    
     public static final ResourceKey<ConfiguredFeature<?, ?>> CUSTOM_TREE_KEY =
             ResourceKey.create(Registries.CONFIGURED_FEATURE,
                     ResourceLocation.fromNamespaceAndPath(ReCamped.MOD_ID, "custom_tree"));
