@@ -15,6 +15,8 @@ public class ReCampedTreeGrowers {
             Optional.empty(), Optional.of(RCPConfiguredFeatures.AUTUMN_OAK_KEY), Optional.empty());
     public static final TreeGrower GOLDEN_BIRCH = new TreeGrower(ReCamped.MOD_ID + ":golden_birch",
             Optional.empty(), Optional.of(RCPConfiguredFeatures.GOLDEN_BIRCH_KEY), Optional.empty());
+    public static final TreeGrower LAVENDER_PINE = new TreeGrower(ReCaped.MOD_ID + ":lavender_pine",
+            Optional.empty(), Optional.of(RCPConfiguredFeatures.LAVENDER_PINE_KEY), Optional.empty());
 
 /**
     public static final TreeGrower GOLDEN_BIRCH = new TreeGrower(Camped.MOD_ID + ":golden_birch",
